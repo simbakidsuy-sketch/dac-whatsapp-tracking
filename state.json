@@ -1984,5 +1984,17 @@
     "phone": "091374377",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-11-30T11:00:35"
+  },
+  "8821773374796": {
+    "destinatario": "GIULIANA OLIVERA",
+    "phone": "091643286",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-11-30T12:00:29"
+  },
+  "8821773389156": {
+    "destinatario": "FERNANDA GOROSTIAGA DORADO",
+    "phone": "098359983",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-11-30T12:00:29"
   }
 }
