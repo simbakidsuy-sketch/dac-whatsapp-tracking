@@ -2002,5 +2002,11 @@
     "phone": "097462455",
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-11-30T16:00:51"
+  },
+  "8821776231352": {
+    "destinatario": "MARIA ANTONELA",
+    "phone": "098031636",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-11-30T20:00:28"
   }
 }
