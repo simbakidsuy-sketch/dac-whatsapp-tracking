@@ -1880,8 +1880,8 @@
   "8821771817191": {
     "destinatario": "FEDERICO DEMEDICI",
     "phone": "099797734",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-01T17:00:33"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-01T19:00:25"
   },
   "8821771820130": {
     "destinatario": "CAMILA GIRIBONE",
@@ -1934,8 +1934,8 @@
   "8821771894178": {
     "destinatario": "SANDRA ZAZPE",
     "phone": "094865622",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-01T13:00:36"
+    "status": "Disculpas, no alcanzamos a entregar tu paquete, nuevamente saldrá a reparto",
+    "updated_at": "2026-12-01T19:00:25"
   },
   "8821771895688": {
     "destinatario": "ROSARIO LOBATO",
@@ -2018,8 +2018,8 @@
   "8821776231352": {
     "destinatario": "MARIA ANTONELA",
     "phone": "098031636",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-01T13:00:38"
+    "status": "Tu paquete está en viaje a FRAY BENTOS",
+    "updated_at": "2026-12-01T19:00:25"
   },
   "8821776799083": {
     "destinatario": "MARISABENTANCOR",
@@ -2060,14 +2060,14 @@
   "8821777103169": {
     "destinatario": "CAMILA MARTINEZ",
     "phone": "098095078",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-01T13:00:41"
+    "status": "Tu paquete está en viaje a TERMINAL ARTIGAS",
+    "updated_at": "2026-12-01T19:00:25"
   },
   "8821777159130": {
     "destinatario": "MARIA DE LOS ANGELES IRURUETA",
     "phone": "099530117",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-01T13:00:41"
+    "status": "Tu paquete está en viaje a DOLORES",
+    "updated_at": "2026-12-01T19:00:26"
   },
   "8821777242298": {
     "destinatario": "VICTOR HUGO PERINE PEREIRA",
@@ -2096,8 +2096,8 @@
   "8821777588496": {
     "destinatario": "REBECCA ROSSI",
     "phone": "098859985",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-01T13:00:44"
+    "status": "Tu paquete está en viaje a FRAY BENTOS",
+    "updated_at": "2026-12-01T19:00:26"
   },
   "8821777597249": {
     "destinatario": "MILAGROS MARQUEZ",
@@ -2108,14 +2108,14 @@
   "8821777611979": {
     "destinatario": "VIVIANA ESCOBAR",
     "phone": "098249016",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-01T13:00:45"
+    "status": "Tu paquete está en viaje a DEPOSITO MERCEDES",
+    "updated_at": "2026-12-01T19:00:26"
   },
   "8821777619896": {
     "destinatario": "MARIA INNAMORATO",
     "phone": "098121905",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-01T13:00:45"
+    "status": "Tu paquete está en viaje a DEPOSITO PAYSANDU",
+    "updated_at": "2026-12-01T19:00:27"
   },
   "8821777648233": {
     "destinatario": "MARIANA TECHERA",
@@ -2132,8 +2132,8 @@
   "8821778252161": {
     "destinatario": "NATALIA BICHINQUE",
     "phone": "098298754",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-01T13:00:45"
+    "status": "Tu paquete está en viaje a RIVERA DEPOSITO",
+    "updated_at": "2026-12-01T19:00:27"
   },
   "8821779209223": {
     "destinatario": "NATHALIE MERINO",
