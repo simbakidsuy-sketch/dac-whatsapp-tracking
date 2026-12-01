@@ -2042,8 +2042,8 @@
   "8821776934469": {
     "destinatario": "CATHERIN BARBOZA",
     "phone": "099463466",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-01T13:00:40"
+    "status": "Tu paquete está en viaje a MALDONADO CALLE LUSSICH",
+    "updated_at": "2026-12-01T23:00:24"
   },
   "8821776948435": {
     "destinatario": "YOSELIN FABRA",
@@ -2054,8 +2054,8 @@
   "8821777074564": {
     "destinatario": "LUCIA ACOSTA",
     "phone": "097989386",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-01T13:00:40"
+    "status": "Tu paquete está en viaje a CHUY DAC",
+    "updated_at": "2026-12-01T23:00:24"
   },
   "8821777103169": {
     "destinatario": "CAMILA MARTINEZ",
@@ -2120,8 +2120,8 @@
   "8821777648233": {
     "destinatario": "MARIANA TECHERA",
     "phone": "091859328",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-01T13:00:45"
+    "status": "Tu paquete está en viaje a PAN DE AZUCAR DAC",
+    "updated_at": "2026-12-01T23:00:25"
   },
   "8821777677760": {
     "destinatario": "LORENA RODRIGUEZ",
@@ -2168,7 +2168,7 @@
   "8991778553211": {
     "destinatario": "ANLIA PENA",
     "phone": null,
-    "status": "Tu paquete fue recibido por DAC en: LA COMERCIAL",
-    "updated_at": "2026-12-01T13:00:45"
+    "status": "Tu paquete está en viaje a PAN DE AZUCAR DAC",
+    "updated_at": "2026-12-01T23:00:25"
   }
 }
