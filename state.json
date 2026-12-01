@@ -281,6 +281,12 @@
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-01T13:00:42"
   },
+  "8001779246827": {
+    "destinatario": "EVANGELINA PEDRONCINO",
+    "phone": "091464128",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-01T15:00:55"
+  },
   "8821381103186": {
     "destinatario": "JURI SILVA",
     "phone": null,
@@ -1868,8 +1874,8 @@
   "8821771814342": {
     "destinatario": "ALEXA MENDOZA",
     "phone": "099111970",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-01T13:00:34"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-01T15:00:31"
   },
   "8821771817191": {
     "destinatario": "FEDERICO DEMEDICI",
@@ -1922,8 +1928,8 @@
   "8821771874746": {
     "destinatario": "MARIANA FOSSATTI",
     "phone": "098948733",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-01T13:00:36"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-01T15:00:32"
   },
   "8821771894178": {
     "destinatario": "SANDRA ZAZPE",
@@ -1934,8 +1940,8 @@
   "8821771895688": {
     "destinatario": "ROSARIO LOBATO",
     "phone": "098923350",
-    "status": "Tu paquete se encuentra en LA CAPUERA",
-    "updated_at": "2026-12-01T13:00:36"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-01T15:00:32"
   },
   "8821773314265": {
     "destinatario": "JUANA CARDOSO",
@@ -1982,8 +1988,8 @@
   "8821773344769": {
     "destinatario": "DANIELA ALVAREZ",
     "phone": "099409320",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-01T13:00:38"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-01T15:00:32"
   },
   "8821773349535": {
     "destinatario": "CECILIA PEPE",
@@ -2128,6 +2134,12 @@
     "phone": "098298754",
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-01T13:00:45"
+  },
+  "8821779209223": {
+    "destinatario": "NATHALIE MERINO",
+    "phone": "098236310",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-01T15:00:55"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
