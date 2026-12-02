@@ -287,6 +287,12 @@
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-02T14:00:30"
   },
+  "8001784461716": {
+    "destinatario": "CATHERINE CASTRO",
+    "phone": "095791199",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-02T17:00:30"
+  },
   "8821381103186": {
     "destinatario": "JURI SILVA",
     "phone": null,
@@ -2078,8 +2084,8 @@
   "8821777261436": {
     "destinatario": "MARÍA BELÉN MIRABALLES AZCUÉ",
     "phone": "099950044",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-02T14:00:29"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-02T17:00:30"
   },
   "8821777545860": {
     "destinatario": "MELISSA MESCHINO ANTÚNEZ",
@@ -2200,6 +2206,12 @@
     "phone": "099742465",
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-02T14:00:33"
+  },
+  "8821784378236": {
+    "destinatario": "MARÍA LUISA GONZÁLEZ FIGUEREDO",
+    "phone": "091370397",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-02T17:00:30"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
