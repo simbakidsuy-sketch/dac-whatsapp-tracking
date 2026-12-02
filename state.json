@@ -1964,8 +1964,8 @@
   "8821773320964": {
     "destinatario": "CECILIA CHARQUERO",
     "phone": "099052701",
-    "status": "Tu paquete se encuentra en PASO DE LOS TOROS",
-    "updated_at": "2026-12-01T12:00:33"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-02T18:00:36"
   },
   "8821773322996": {
     "destinatario": "LOURDES RODRIGUEZ",
@@ -2212,6 +2212,18 @@
     "phone": "091370397",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-02T17:00:30"
+  },
+  "8821784571993": {
+    "destinatario": "EMMANUEL OLIVERA",
+    "phone": "092884278",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-02T18:00:37"
+  },
+  "8821784621731": {
+    "destinatario": "JANETTE ARCE",
+    "phone": "098427481",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-02T18:00:37"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
