@@ -2042,8 +2042,8 @@
   "8821776934469": {
     "destinatario": "CATHERIN BARBOZA",
     "phone": "099463466",
-    "status": "Tu paquete está en viaje a MALDONADO CALLE LUSSICH",
-    "updated_at": "2026-12-01T23:00:24"
+    "status": "Tu paquete se encuentra en MALDONADO CALLE LUSSICH",
+    "updated_at": "2026-12-02T15:00:41"
   },
   "8821776948435": {
     "destinatario": "YOSELIN FABRA",
@@ -2072,8 +2072,8 @@
   "8821777242298": {
     "destinatario": "VICTOR HUGO PERINE PEREIRA",
     "phone": "091954923",
-    "status": "Tu paquete está en viaje a SALINAS",
-    "updated_at": "2026-12-02T11:00:31"
+    "status": "Tu paquete se encuentra en SALINAS",
+    "updated_at": "2026-12-02T15:00:41"
   },
   "8821777261436": {
     "destinatario": "MARÍA BELÉN MIRABALLES AZCUÉ",
@@ -2108,14 +2108,14 @@
   "8821777611979": {
     "destinatario": "VIVIANA ESCOBAR",
     "phone": "098249016",
-    "status": "Tu paquete se encuentra en DEPOSITO MERCEDES",
-    "updated_at": "2026-12-02T12:00:34"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-02T15:00:41"
   },
   "8821777619896": {
     "destinatario": "MARIA INNAMORATO",
     "phone": "098121905",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-02T13:00:30"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-02T15:00:42"
   },
   "8821777648233": {
     "destinatario": "MARIANA TECHERA",
