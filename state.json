@@ -2030,8 +2030,8 @@
   "8821776799083": {
     "destinatario": "MARISABENTANCOR",
     "phone": "091812982",
-    "status": "Tu paquete se encuentra en SAN RAMON",
-    "updated_at": "2026-12-02T19:00:34"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-03T14:00:33"
   },
   "8821776855245": {
     "destinatario": "ELIANA BONNAHON",
@@ -2114,8 +2114,8 @@
   "8821777611979": {
     "destinatario": "VIVIANA ESCOBAR",
     "phone": "098249016",
-    "status": "Tu paquete quedó listo para retirar en la agencia",
-    "updated_at": "2026-12-02T20:00:29"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-03T14:00:34"
   },
   "8821777619896": {
     "destinatario": "MARIA INNAMORATO",
@@ -2156,14 +2156,14 @@
   "8821779329367": {
     "destinatario": "MATHIAS SOTELO",
     "phone": "092765906",
-    "status": "Tu paquete está en viaje a MALDONADO",
-    "updated_at": "2026-12-03T11:00:29"
+    "status": "Tu paquete se encuentra en MALDONADO",
+    "updated_at": "2026-12-03T14:00:35"
   },
   "8821779397382": {
     "destinatario": "NADIA YACKES",
     "phone": "091894658",
-    "status": "Tu paquete se encuentra en JUAN LACAZE",
-    "updated_at": "2026-12-03T12:00:43"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-03T14:00:35"
   },
   "8821779419714": {
     "destinatario": "MARA URIARTE",
