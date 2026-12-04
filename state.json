@@ -2204,8 +2204,8 @@
   "8821782929488": {
     "destinatario": "CECILIA GONZALEZ GONZLEZ",
     "phone": "099742465",
-    "status": "Tu paquete se encuentra en CARDONA",
-    "updated_at": "2026-12-03T17:00:36"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-04T13:00:32"
   },
   "8821784378236": {
     "destinatario": "MARÍA LUISA GONZÁLEZ FIGUEREDO",
@@ -2264,8 +2264,8 @@
   "8821787765025": {
     "destinatario": "ANDREA HERNANDEZ",
     "phone": "098138381",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-04T11:00:30"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-04T13:00:32"
   },
   "8821787784610": {
     "destinatario": "LAYLA OLIVERA",
@@ -2300,7 +2300,7 @@
   "8991778553211": {
     "destinatario": "ANLIA PENA",
     "phone": null,
-    "status": "Reclamo iniciado. Te informamos que el plazo de gestión de los reclamos es de 48 a 72 horas hábiles a partir de su ingreso",
-    "updated_at": "2026-12-03T19:00:31"
+    "status": "Tu paquete se encuentra en PIRIAPOLIS",
+    "updated_at": "2026-12-04T13:00:32"
   }
 }
