@@ -2216,8 +2216,8 @@
   "8821784571993": {
     "destinatario": "EMMANUEL OLIVERA",
     "phone": "092884278",
-    "status": "Tu paquete se encuentra en COLONIA VALDENSE",
-    "updated_at": "2026-12-04T16:00:36"
+    "status": "Tu paquete se encuentra en NUEVA HELVECIA",
+    "updated_at": "2026-12-04T19:00:39"
   },
   "8821784621731": {
     "destinatario": "JANETTE ARCE",
@@ -2240,8 +2240,8 @@
   "8821786422534": {
     "destinatario": "NADIA ALVAREZ",
     "phone": "096432414",
-    "status": "Tu paquete se encuentra en PASO DE LOS TOROS",
-    "updated_at": "2026-12-04T12:00:33"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-04T19:00:39"
   },
   "8821786454389": {
     "destinatario": "ANABELLA VALLI",
@@ -2252,8 +2252,8 @@
   "8821786494629": {
     "destinatario": "MARÍA EUGENIA ZAPATA",
     "phone": "099495941",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-04T17:00:28"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-04T19:00:40"
   },
   "8821786522677": {
     "destinatario": "SANDRA CIFUENTES",
@@ -2296,6 +2296,18 @@
     "phone": "099889612",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-04T11:00:31"
+  },
+  "8821794130385": {
+    "destinatario": "MERCEDES ALMEIDA",
+    "phone": "096526397",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-04T19:00:40"
+  },
+  "8821794349712": {
+    "destinatario": "SOFIA ATTO",
+    "phone": "099990118",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-04T19:00:40"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
