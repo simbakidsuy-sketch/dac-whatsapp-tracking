@@ -2144,8 +2144,8 @@
   "8821779209223": {
     "destinatario": "NATHALIE MERINO",
     "phone": "098236310",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-04T14:00:31"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-04T15:00:34"
   },
   "8821779285537": {
     "destinatario": "CINDY RUSIELLO",
@@ -2222,14 +2222,14 @@
   "8821784621731": {
     "destinatario": "JANETTE ARCE",
     "phone": "098427481",
-    "status": "Tu paquete está en viaje a EL PINAR",
-    "updated_at": "2026-12-04T11:00:29"
+    "status": "Tu paquete se encuentra en EL PINAR",
+    "updated_at": "2026-12-04T15:00:34"
   },
   "8821786291927": {
     "destinatario": "VIRGINIA MARIN",
     "phone": "095474261",
-    "status": "Tu paquete está en viaje a SALINAS",
-    "updated_at": "2026-12-04T11:00:29"
+    "status": "Tu paquete se encuentra en SALINAS",
+    "updated_at": "2026-12-04T15:00:34"
   },
   "8821786401266": {
     "destinatario": "CLAUDIA LARRARTE",
@@ -2252,8 +2252,8 @@
   "8821786494629": {
     "destinatario": "MARÍA EUGENIA ZAPATA",
     "phone": "099495941",
-    "status": "Tu paquete está en viaje a YOUNG",
-    "updated_at": "2026-12-04T11:00:29"
+    "status": "Tu paquete se encuentra en YOUNG",
+    "updated_at": "2026-12-04T15:00:35"
   },
   "8821786522677": {
     "destinatario": "SANDRA CIFUENTES",
