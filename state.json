@@ -2108,8 +2108,8 @@
   "8821777588496": {
     "destinatario": "REBECCA ROSSI",
     "phone": "098859985",
-    "status": "Tu paquete se encuentra en FRAY BENTOS",
-    "updated_at": "2026-12-02T12:00:34"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-05T16:00:31"
   },
   "8821777597249": {
     "destinatario": "MILAGROS MARQUEZ",
@@ -2314,6 +2314,12 @@
     "phone": "099990118",
     "status": "Tu paquete se encuentra en CANELONES",
     "updated_at": "2026-12-05T13:00:29"
+  },
+  "8821797174540": {
+    "destinatario": "CLAUDIA VIANA",
+    "phone": "097682452",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-05T16:00:32"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
