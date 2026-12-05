@@ -2252,8 +2252,8 @@
   "8821786454389": {
     "destinatario": "ANABELLA VALLI",
     "phone": "099099588",
-    "status": "Tu paquete se encuentra en DEPOSITO CDD",
-    "updated_at": "2026-12-04T11:00:29"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-05T13:00:29"
   },
   "8821786494629": {
     "destinatario": "MARÍA EUGENIA ZAPATA",
@@ -2300,8 +2300,8 @@
   "8821791986280": {
     "destinatario": "NOELIA CARABALLO",
     "phone": "099889612",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-05T11:00:25"
+    "status": "Tu paquete está en viaje a SAN JACINTO",
+    "updated_at": "2026-12-05T13:00:29"
   },
   "8821794130385": {
     "destinatario": "MERCEDES ALMEIDA",
@@ -2312,8 +2312,8 @@
   "8821794349712": {
     "destinatario": "SOFIA ATTO",
     "phone": "099990118",
-    "status": "Tu paquete está en viaje a CANELONES",
-    "updated_at": "2026-12-05T11:00:26"
+    "status": "Tu paquete se encuentra en CANELONES",
+    "updated_at": "2026-12-05T13:00:29"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
