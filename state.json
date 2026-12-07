@@ -2318,14 +2318,14 @@
   "8821797174540": {
     "destinatario": "CLAUDIA VIANA",
     "phone": "097682452",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:32"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:37"
   },
   "8821797321296": {
     "destinatario": "ROMINA RODRÍGUEZ RÍOS",
     "phone": "099460364",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:32"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:37"
   },
   "8821797328644": {
     "destinatario": "ANTONELLA FERNÁNDEZ",
@@ -2348,20 +2348,20 @@
   "8821799417679": {
     "destinatario": "JOAQUINA MALAN",
     "phone": "099390596",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:33"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:38"
   },
   "8821799422556": {
     "destinatario": "ALEXIA PODKIDAYLO",
     "phone": "098644862",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:34"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:38"
   },
   "8821799428050": {
     "destinatario": "DANIELA SOSA",
     "phone": "095529269",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:35"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:39"
   },
   "8821799433128": {
     "destinatario": "ANA LOPEZ",
@@ -2390,20 +2390,20 @@
   "8821799501362": {
     "destinatario": "VIRGINIA SARAVIA",
     "phone": "099746637",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:45"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:39"
   },
   "8821799512226": {
     "destinatario": "CAMILA SCARONE",
     "phone": "099426080",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:46"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:40"
   },
   "8821799525124": {
     "destinatario": "MAGGI GULARTE",
     "phone": "099756380",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:46"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:40"
   },
   "8821799552873": {
     "destinatario": "ROMINA EVANGELISTA",
@@ -2414,14 +2414,14 @@
   "8821799563675": {
     "destinatario": "GIMENA GONZALEZ",
     "phone": "099916547",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:47"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:40"
   },
   "8821800228082": {
     "destinatario": "ELENA MARTINEZ",
     "phone": "098638738",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:48"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:41"
   },
   "8821800438688": {
     "destinatario": "FLORENCIA SOLIMANO",
@@ -2438,14 +2438,20 @@
   "8821800584221": {
     "destinatario": "MONICA DIAZ",
     "phone": "094594924",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:49"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:41"
   },
   "8821800639871": {
     "destinatario": "KAYCOBÉ GÓMEZ",
     "phone": "098407556",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-07T17:00:49"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-07T19:00:41"
+  },
+  "8821801783012": {
+    "destinatario": "JENIFER RUIK",
+    "phone": "098014608",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-07T19:00:42"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
