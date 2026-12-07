@@ -299,6 +299,12 @@
     "status": "Tu paquete está en viaje a CANELONES",
     "updated_at": "2026-12-07T20:00:35"
   },
+  "8001802603943": {
+    "destinatario": "MALENA GARBUYO CUADRA",
+    "phone": "092639692",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-07T21:00:36"
+  },
   "8821381103186": {
     "destinatario": "JURI SILVA",
     "phone": null,
@@ -2180,8 +2186,8 @@
   "8821782833335": {
     "destinatario": "RICHARD SARACHO",
     "phone": "099864896",
-    "status": "Tu paquete se encuentra en DEPOSITO DURAZNO",
-    "updated_at": "2026-12-03T21:00:41"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-07T21:00:36"
   },
   "8821782842146": {
     "destinatario": "JIMENA  RODRÍGUEZ",
@@ -2452,6 +2458,30 @@
     "phone": "098014608",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-07T19:00:42"
+  },
+  "8821802910819": {
+    "destinatario": "MILAGROS SILVA",
+    "phone": "093476367 33",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-07T21:00:36"
+  },
+  "8821802930173": {
+    "destinatario": "CATERINE CAMBIO",
+    "phone": "098416035",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-07T21:00:37"
+  },
+  "8821802974859": {
+    "destinatario": "BERTA ALICE GUASQUE",
+    "phone": "091321619",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-07T21:00:37"
+  },
+  "8821803023771": {
+    "destinatario": "ROMINA SOSA",
+    "phone": "093358072",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-07T21:00:38"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
