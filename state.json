@@ -2408,8 +2408,8 @@
   "8821799525124": {
     "destinatario": "MAGGI GULARTE",
     "phone": "099756380",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-07T19:00:40"
+    "status": "Tu paquete está en viaje a SARANDI DEL YI",
+    "updated_at": "2026-12-07T23:00:29"
   },
   "8821799552873": {
     "destinatario": "ROMINA EVANGELISTA",
@@ -2506,6 +2506,12 @@
     "phone": "091048828",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-07T22:00:31"
+  },
+  "8821803883734": {
+    "destinatario": "FENY FERNANDEZ",
+    "phone": "094689689",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-07T23:00:29"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
