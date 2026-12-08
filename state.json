@@ -2348,8 +2348,8 @@
   "8821799401426": {
     "destinatario": "GIULIANA GONZALEZ",
     "phone": "097314972",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-08T15:00:37"
+    "status": "Tu paquete quedó listo para retirar en la agencia",
+    "updated_at": "2026-12-08T21:00:36"
   },
   "8821799411437": {
     "destinatario": "ALEXANDRA RODRÍGUEZ",
@@ -2444,8 +2444,8 @@
   "8821800482690": {
     "destinatario": "VIRGINIA RODAS",
     "phone": "099802825",
-    "status": "Tu paquete se encuentra en COLONIA SHOPPING",
-    "updated_at": "2026-12-08T11:00:33"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-08T21:00:36"
   },
   "8821800584221": {
     "destinatario": "MONICA DIAZ",
@@ -2462,8 +2462,8 @@
   "8821801783012": {
     "destinatario": "JENIFER RUIK",
     "phone": "098014608",
-    "status": "Tu paquete está en viaje a MINAS",
-    "updated_at": "2026-12-08T19:00:39"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-08T21:00:37"
   },
   "8821802910819": {
     "destinatario": "MILAGROS SILVA",
@@ -2480,8 +2480,8 @@
   "8821802974859": {
     "destinatario": "BERTA ALICE GUASQUE",
     "phone": "091321619",
-    "status": "Tu paquete está en viaje a CURTINA",
-    "updated_at": "2026-12-08T19:00:39"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-08T21:00:37"
   },
   "8821803023771": {
     "destinatario": "ROMINA SOSA",
@@ -2596,6 +2596,12 @@
     "phone": "098052731",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-08T20:00:36"
+  },
+  "8821808186258": {
+    "destinatario": "SANDRA RODRÍGUEZ",
+    "phone": "095587461",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-08T21:00:37"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
