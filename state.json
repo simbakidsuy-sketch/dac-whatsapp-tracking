@@ -2288,8 +2288,8 @@
   "8821791967297": {
     "destinatario": "EVELYN GOMENSORO",
     "phone": "092483934",
-    "status": "Tu paquete se encuentra en GUICHON",
-    "updated_at": "2026-12-05T15:00:33"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-08T15:00:36"
   },
   "8821791972949": {
     "destinatario": "LETICIA MUNIZ",
@@ -2336,14 +2336,14 @@
   "8821797328644": {
     "destinatario": "ANTONELLA FERNÁNDEZ",
     "phone": "094233956",
-    "status": "Tu paquete está en viaje a BARROS BLANCOS",
-    "updated_at": "2026-12-08T11:00:30"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-08T15:00:36"
   },
   "8821799401426": {
     "destinatario": "GIULIANA GONZALEZ",
     "phone": "097314972",
-    "status": "Tu paquete se encuentra en DEPOSITO MERCEDES",
-    "updated_at": "2026-12-08T11:00:30"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-08T15:00:37"
   },
   "8821799411437": {
     "destinatario": "ALEXANDRA RODRÍGUEZ",
@@ -2420,8 +2420,8 @@
   "8821799563675": {
     "destinatario": "GIMENA GONZALEZ",
     "phone": "099916547",
-    "status": "Tu paquete se encuentra en MINAS",
-    "updated_at": "2026-12-08T12:00:32"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-08T15:00:37"
   },
   "8821800228082": {
     "destinatario": "ELENA MARTINEZ",
@@ -2512,6 +2512,18 @@
     "phone": "094689689",
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-08T14:00:34"
+  },
+  "8821805881519": {
+    "destinatario": "MELISA RODE",
+    "phone": "099340965",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-08T15:00:38"
+  },
+  "8821805961761": {
+    "destinatario": "ERIKA ACOSTA",
+    "phone": "091965347",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-08T15:00:38"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
