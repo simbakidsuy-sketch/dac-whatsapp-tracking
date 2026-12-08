@@ -2336,8 +2336,8 @@
   "8821797321296": {
     "destinatario": "ROMINA RODRÍGUEZ RÍOS",
     "phone": "099460364",
-    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
-    "updated_at": "2026-12-08T14:00:28"
+    "status": "Tu paquete quedó listo para retirar en la agencia",
+    "updated_at": "2026-12-08T20:00:34"
   },
   "8821797328644": {
     "destinatario": "ANTONELLA FERNÁNDEZ",
@@ -2372,20 +2372,20 @@
   "8821799428050": {
     "destinatario": "DANIELA SOSA",
     "phone": "095529269",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-07T19:00:39"
+    "status": "Tu paquete se encuentra en EL PINAR",
+    "updated_at": "2026-12-08T20:00:34"
   },
   "8821799433128": {
     "destinatario": "ANA LOPEZ",
     "phone": "099818270",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-08T14:00:29"
+    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
+    "updated_at": "2026-12-08T20:00:34"
   },
   "8821799435894": {
     "destinatario": "BÁRBARA BEN",
     "phone": "098371288",
-    "status": "Tu paquete está listo para entregar en CARMELO. Por consulta de ubicación y horario de la Agencia puede ingresar a nuestro sitio web www.dac.com.uy",
-    "updated_at": "2026-12-08T11:00:31"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-08T20:00:35"
   },
   "8821799439635": {
     "destinatario": "CAROLINA MADEIRA",
@@ -2408,8 +2408,8 @@
   "8821799512226": {
     "destinatario": "CAMILA SCARONE",
     "phone": "099426080",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-08T17:00:36"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-08T20:00:35"
   },
   "8821799525124": {
     "destinatario": "MAGGI GULARTE",
@@ -2432,8 +2432,8 @@
   "8821800228082": {
     "destinatario": "ELENA MARTINEZ",
     "phone": "098638738",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-07T19:00:41"
+    "status": "Tu paquete se encuentra en EL PINAR",
+    "updated_at": "2026-12-08T20:00:35"
   },
   "8821800438688": {
     "destinatario": "FLORENCIA SOLIMANO",
@@ -2450,8 +2450,8 @@
   "8821800584221": {
     "destinatario": "MONICA DIAZ",
     "phone": "094594924",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-07T19:00:41"
+    "status": "Tu paquete se encuentra en EL PINAR",
+    "updated_at": "2026-12-08T20:00:35"
   },
   "8821800639871": {
     "destinatario": "KAYCOBÉ GÓMEZ",
@@ -2590,6 +2590,12 @@
     "phone": "092801293",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-08T19:00:43"
+  },
+  "8821807612518": {
+    "destinatario": "EUGENIA HENRY",
+    "phone": "098052731",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-08T20:00:36"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
