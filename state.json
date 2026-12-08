@@ -305,6 +305,12 @@
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-08T14:00:31"
   },
+  "8001806106977": {
+    "destinatario": "FLORENCIA LOPEZ",
+    "phone": "091852202",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-08T16:00:35"
+  },
   "8821381103186": {
     "destinatario": "JURI SILVA",
     "phone": null,
@@ -2402,8 +2408,8 @@
   "8821799512226": {
     "destinatario": "CAMILA SCARONE",
     "phone": "099426080",
-    "status": "Tu paquete está en viaje a MALDONADO",
-    "updated_at": "2026-12-08T11:00:32"
+    "status": "Tu paquete se encuentra en MALDONADO",
+    "updated_at": "2026-12-08T16:00:34"
   },
   "8821799525124": {
     "destinatario": "MAGGI GULARTE",
@@ -2414,8 +2420,8 @@
   "8821799552873": {
     "destinatario": "ROMINA EVANGELISTA",
     "phone": "098632889",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-08T13:00:36"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-08T16:00:34"
   },
   "8821799563675": {
     "destinatario": "GIMENA GONZALEZ",
