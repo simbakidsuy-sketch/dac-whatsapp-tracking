@@ -2504,8 +2504,8 @@
   "8821803377853": {
     "destinatario": "LAURA DIAZ",
     "phone": "094991601",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-09T14:00:31"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-09T18:00:35"
   },
   "8821803569065": {
     "destinatario": "LUCIA MELE",
@@ -2632,6 +2632,12 @@
     "phone": "093337650",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-09T17:00:25"
+  },
+  "8821812392390": {
+    "destinatario": "NOEL TARDE",
+    "phone": "091472835",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-09T18:00:35"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
