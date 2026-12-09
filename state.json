@@ -2462,8 +2462,8 @@
   "8821801783012": {
     "destinatario": "JENIFER RUIK",
     "phone": "098014608",
-    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
-    "updated_at": "2026-12-08T21:00:37"
+    "status": "Tu paquete se encuentra en MINAS",
+    "updated_at": "2026-12-09T13:00:34"
   },
   "8821802910819": {
     "destinatario": "MILAGROS SILVA",
@@ -2602,6 +2602,18 @@
     "phone": "095587461",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-08T21:00:37"
+  },
+  "8821810423061": {
+    "destinatario": "DEBORAH  AVILA",
+    "phone": "094144049",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-09T13:00:34"
+  },
+  "8821810512440": {
+    "destinatario": "MARIA ITURRIA",
+    "phone": "095254280",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-09T13:00:35"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
