@@ -311,6 +311,12 @@
     "status": "Tu paquete fue entregado",
     "updated_at": "2026-12-10T19:00:40"
   },
+  "8001818599198": {
+    "destinatario": "JIMENA PIÑEIRO",
+    "phone": "091406233",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-10T21:00:34"
+  },
   "8821381103186": {
     "destinatario": "JURI SILVA",
     "phone": null,
@@ -2552,8 +2558,8 @@
   "8821807150627": {
     "destinatario": "MARÍA EUGUI",
     "phone": "099326572",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-10T11:00:27"
+    "status": "Tu paquete se encuentra en DOLORES",
+    "updated_at": "2026-12-10T21:00:33"
   },
   "8821807190027": {
     "destinatario": "EUGENIA ATRAT",
@@ -2692,6 +2698,12 @@
     "phone": "095930488",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-10T20:00:39"
+  },
+  "8821818504328": {
+    "destinatario": "CLARA BONFIGLIO",
+    "phone": "098574131",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-10T21:00:34"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
