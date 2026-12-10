@@ -308,8 +308,8 @@
   "8001806106977": {
     "destinatario": "FLORENCIA LOPEZ",
     "phone": "091852202",
-    "status": "Tu paquete está en viaje a PASO DE LOS TOROS",
-    "updated_at": "2026-12-10T11:00:27"
+    "status": "Tu paquete se encuentra en PASO DE LOS TOROS",
+    "updated_at": "2026-12-10T12:00:35"
   },
   "8821381103186": {
     "destinatario": "JURI SILVA",
@@ -2498,8 +2498,8 @@
   "8821803240852": {
     "destinatario": "LEMILA PALACIOS",
     "phone": "095221317",
-    "status": "Tu paquete se encuentra en DEPOSITO SALTO",
-    "updated_at": "2026-12-09T12:00:36"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-10T12:00:35"
   },
   "8821803377853": {
     "destinatario": "LAURA DIAZ",
@@ -2576,8 +2576,8 @@
   "8821807505527": {
     "destinatario": "PAULA MENDIZABAL TORRES",
     "phone": null,
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-10T11:00:29"
+    "status": "Tu paquete está en viaje a NUEVA HELVECIA",
+    "updated_at": "2026-12-10T12:00:35"
   },
   "8821807540675": {
     "destinatario": "GABRIELA CARDOZO",
@@ -2612,8 +2612,8 @@
   "8821810512440": {
     "destinatario": "MARIA ITURRIA",
     "phone": "095254280",
-    "status": "Tu paquete está en viaje a CENTRO OPERACIONES MVD",
-    "updated_at": "2026-12-09T23:00:29"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-10T12:00:36"
   },
   "8821810551183": {
     "destinatario": "MARIA INES CONDE",
