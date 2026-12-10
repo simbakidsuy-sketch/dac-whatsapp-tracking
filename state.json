@@ -2534,8 +2534,8 @@
   "8821807075278": {
     "destinatario": "CATHERINE YAKES",
     "phone": "091902225",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-10T11:00:27"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-10T15:00:29"
   },
   "8821807115626": {
     "destinatario": "MARIANGEL MACIAS",
@@ -2638,6 +2638,30 @@
     "phone": "091472835",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-09T18:00:35"
+  },
+  "8821816160253": {
+    "destinatario": "PAOLA BOLATTI",
+    "phone": "095025353",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-10T15:00:29"
+  },
+  "8821816224989": {
+    "destinatario": "MARÍA CRISTINA SCHOL",
+    "phone": "099142783",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-10T15:00:30"
+  },
+  "8821816360970": {
+    "destinatario": "MARIA EUGENIA ARIAS TOLOSA",
+    "phone": "095144022",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-10T15:00:30"
+  },
+  "8821816396855": {
+    "destinatario": "FLORENCIA HOUJEIJE",
+    "phone": "097827118",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-10T15:00:31"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
