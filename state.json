@@ -2438,8 +2438,8 @@
   "8821800228082": {
     "destinatario": "ELENA MARTINEZ",
     "phone": "098638738",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-11T14:00:33"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-11T17:00:32"
   },
   "8821800438688": {
     "destinatario": "FLORENCIA SOLIMANO",
@@ -2600,8 +2600,8 @@
   "8821807612518": {
     "destinatario": "EUGENIA HENRY",
     "phone": "098052731",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-11T15:00:38"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-11T17:00:33"
   },
   "8821808186258": {
     "destinatario": "SANDRA RODRÍGUEZ",
@@ -2624,8 +2624,8 @@
   "8821810551183": {
     "destinatario": "MARIA INES CONDE",
     "phone": "099945228",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-11T13:00:28"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-11T17:00:33"
   },
   "8821810576845": {
     "destinatario": "ANTONELLA GONZALEZ",
@@ -2728,6 +2728,18 @@
     "phone": "099418330",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-11T15:00:39"
+  },
+  "8821822739539": {
+    "destinatario": "ALEJANDRA LOPEZ",
+    "phone": "099796118",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-11T17:00:33"
+  },
+  "8821822784830": {
+    "destinatario": "ROMINA MONANCILLO",
+    "phone": "098646889",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-11T17:00:34"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
