@@ -2624,8 +2624,8 @@
   "8821810551183": {
     "destinatario": "MARIA INES CONDE",
     "phone": "099945228",
-    "status": "Tu paquete se encuentra en MALDONADO",
-    "updated_at": "2026-12-11T11:00:27"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-11T13:00:28"
   },
   "8821810576845": {
     "destinatario": "ANTONELLA GONZALEZ",
@@ -2654,8 +2654,8 @@
   "8821816224989": {
     "destinatario": "MARÍA CRISTINA SCHOL",
     "phone": "099142783",
-    "status": "Tu paquete se encuentra en MALDONADO",
-    "updated_at": "2026-12-11T11:00:29"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-11T13:00:28"
   },
   "8821816360970": {
     "destinatario": "MARIA EUGENIA ARIAS TOLOSA",
@@ -2666,8 +2666,8 @@
   "8821816396855": {
     "destinatario": "FLORENCIA HOUJEIJE",
     "phone": "097827118",
-    "status": "Tu paquete está en viaje a CIUDAD DEL PLATA",
-    "updated_at": "2026-12-10T23:00:29"
+    "status": "Tu paquete se encuentra en CIUDAD DEL PLATA",
+    "updated_at": "2026-12-11T13:00:28"
   },
   "8821816456071": {
     "destinatario": "PAMELA CARDOZO",
@@ -2704,6 +2704,24 @@
     "phone": "098574131",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-10T21:00:34"
+  },
+  "8821821274184": {
+    "destinatario": "CINTIA BERISSO MUNUA",
+    "phone": "091444720",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-11T13:00:28"
+  },
+  "8821821286368": {
+    "destinatario": "MICAELA ZAPATA",
+    "phone": "091466523",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-11T13:00:29"
+  },
+  "8821821316359": {
+    "destinatario": "GABRIELA FERNÁNDEZ",
+    "phone": "099584992",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-11T13:00:29"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
