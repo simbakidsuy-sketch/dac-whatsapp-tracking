@@ -2600,8 +2600,8 @@
   "8821807612518": {
     "destinatario": "EUGENIA HENRY",
     "phone": "098052731",
-    "status": "Tu paquete se encuentra en MINAS",
-    "updated_at": "2026-12-11T12:00:41"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-11T15:00:38"
   },
   "8821808186258": {
     "destinatario": "SANDRA RODRÍGUEZ",
@@ -2612,8 +2612,8 @@
   "8821810423061": {
     "destinatario": "DEBORAH  AVILA",
     "phone": "094144049",
-    "status": "Tu paquete está en viaje a LAS PIEDRAS",
-    "updated_at": "2026-12-11T12:00:41"
+    "status": "Tu paquete está listo para entregar en LAS PIEDRAS. Por consulta de ubicación y horario de la Agencia puede ingresar a nuestro sitio web www.dac.com.uy",
+    "updated_at": "2026-12-11T15:00:38"
   },
   "8821810512440": {
     "destinatario": "MARIA ITURRIA",
@@ -2672,8 +2672,8 @@
   "8821816456071": {
     "destinatario": "PAMELA CARDOZO",
     "phone": "091278395",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-11T11:00:29"
+    "status": "Tu paquete está en viaje a RIVERA DEPOSITO",
+    "updated_at": "2026-12-11T15:00:38"
   },
   "8821816468516": {
     "destinatario": "CAROLINA RAMOS",
@@ -2684,8 +2684,8 @@
   "8821816489976": {
     "destinatario": "SOFÍA TECHERA",
     "phone": "099642259",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-11T11:00:29"
+    "status": "Tu paquete está en viaje a TACUAREMBO DEPOSITO",
+    "updated_at": "2026-12-11T15:00:39"
   },
   "8821816775672": {
     "destinatario": "ALIANGELA DEPABLOS",
@@ -2722,6 +2722,12 @@
     "phone": "099584992",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-11T13:00:29"
+  },
+  "8821821834252": {
+    "destinatario": "BLANCA SOFIA MORI",
+    "phone": "099418330",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-11T15:00:39"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
