@@ -314,8 +314,8 @@
   "8001818599198": {
     "destinatario": "JIMENA PIÑEIRO",
     "phone": "091406233",
-    "status": "Tu paquete se encuentra en PARQUE DEL PLATA",
-    "updated_at": "2026-12-12T12:00:40"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-12T14:00:32"
   },
   "8001824800639": {
     "destinatario": "FACUNDO MEDIZA",
@@ -2534,8 +2534,8 @@
   "8821805881519": {
     "destinatario": "MELISA RODE",
     "phone": "099340965",
-    "status": "Tu paquete se encuentra en EL PINAR",
-    "updated_at": "2026-12-10T18:00:31"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-12T14:00:32"
   },
   "8821805961761": {
     "destinatario": "ERIKA ACOSTA",
@@ -2726,8 +2726,8 @@
   "8821821316359": {
     "destinatario": "GABRIELA FERNÁNDEZ",
     "phone": "099584992",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-12T13:00:34"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-12T14:00:33"
   },
   "8821821834252": {
     "destinatario": "BLANCA SOFIA MORI",
