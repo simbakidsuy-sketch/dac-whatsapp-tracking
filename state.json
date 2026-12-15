@@ -2762,8 +2762,8 @@
   "8821824607313": {
     "destinatario": "MANUELA LÓPEZ",
     "phone": "099585403",
-    "status": "Tu paquete se encuentra en RIVERA DEPOSITO",
-    "updated_at": "2026-12-15T12:00:31"
+    "status": "Tu paquete está en viaje a RIVERA DEPOSITO",
+    "updated_at": "2026-12-15T15:00:38"
   },
   "8821824629087": {
     "destinatario": "GABRIELA RACEDO",
@@ -2804,8 +2804,8 @@
   "8821827558784": {
     "destinatario": "PILAR NAVARRO",
     "phone": "095676081",
-    "status": "Tu paquete se encuentra en RIVERA DEPOSITO",
-    "updated_at": "2026-12-15T12:00:31"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-15T15:00:38"
   },
   "8821827566027": {
     "destinatario": "VALENTINA ZINOLA",
@@ -3052,6 +3052,18 @@
     "phone": "099295895",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-15T14:00:35"
+  },
+  "8821836399350": {
+    "destinatario": "ANDREA FONSECA",
+    "phone": "098462629",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-15T15:00:39"
+  },
+  "8821836422919": {
+    "destinatario": "ALEJANDRA SILVEIRA",
+    "phone": "099917027",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-15T15:00:39"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
