@@ -320,8 +320,8 @@
   "8001824800639": {
     "destinatario": "FACUNDO MEDIZA",
     "phone": "092745866",
-    "status": "Tu paquete se encuentra en CARDONA",
-    "updated_at": "2026-12-15T12:00:31"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-15T17:00:37"
   },
   "8001830371439": {
     "destinatario": "ANA BELORA",
@@ -2804,8 +2804,8 @@
   "8821827558784": {
     "destinatario": "PILAR NAVARRO",
     "phone": "095676081",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-15T15:00:38"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-15T17:00:37"
   },
   "8821827566027": {
     "destinatario": "VALENTINA ZINOLA",
@@ -2864,8 +2864,8 @@
   "8821830051929": {
     "destinatario": "GABRIELA CAMPO",
     "phone": "098432304",
-    "status": "Tu paquete se encuentra en MALDONADO CALLE LUSSICH",
-    "updated_at": "2026-12-15T14:00:32"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-15T17:00:38"
   },
   "8821830106180": {
     "destinatario": "ESTEFANI ARROQUI",
