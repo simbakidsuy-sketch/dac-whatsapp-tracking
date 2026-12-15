@@ -2822,8 +2822,8 @@
   "8821829486071": {
     "destinatario": "SILVIA SANCHEZ",
     "phone": "098269990",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-15T13:00:40"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-15T21:00:30"
   },
   "8821829489550": {
     "destinatario": "NATALIA MACHADO",
@@ -2906,8 +2906,8 @@
   "8821831931453": {
     "destinatario": "KARINA BOTTARO",
     "phone": "093770184",
-    "status": "Tu paquete está en viaje a TERMINAL FLORIDA",
-    "updated_at": "2026-12-15T19:00:36"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:31"
   },
   "8821831964661": {
     "destinatario": "LUIS CARAM",
@@ -2936,14 +2936,14 @@
   "8821833127756": {
     "destinatario": "MARTA SOSA COLOMBO",
     "phone": "099728482",
-    "status": "Tu paquete está en viaje a RIVERA TERMINAL",
-    "updated_at": "2026-12-15T19:00:37"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:31"
   },
   "8821833169372": {
     "destinatario": "ROMINA YABEN",
     "phone": "098666853",
-    "status": "Tu paquete está en viaje a DURAZNO TERMINAL",
-    "updated_at": "2026-12-15T19:00:38"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:31"
   },
   "8821833184927": {
     "destinatario": "SANTIAGO MALIAN",
@@ -2960,8 +2960,8 @@
   "8821833494312": {
     "destinatario": "RAQUEL SOUZA",
     "phone": "098385539",
-    "status": "Tu paquete está en viaje a TERMINAL FLORIDA",
-    "updated_at": "2026-12-15T19:00:38"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:32"
   },
   "8821833656136": {
     "destinatario": "CAROLINA BALSA",
@@ -2972,8 +2972,8 @@
   "8821835445881": {
     "destinatario": "LUCÍA CORREA",
     "phone": "099608363",
-    "status": "Tu paquete está en viaje a TREINTA Y TRES",
-    "updated_at": "2026-12-15T19:00:38"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:32"
   },
   "8821835464193": {
     "destinatario": "PATRICIA SUAREZ",
@@ -2984,8 +2984,8 @@
   "8821835472938": {
     "destinatario": "VALERIA CAMACHO",
     "phone": "099332982",
-    "status": "Tu paquete está en viaje a SAN JOSE",
-    "updated_at": "2026-12-15T19:00:39"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:33"
   },
   "8821835492998": {
     "destinatario": "FABIAN GAGAUZ",
@@ -2996,14 +2996,14 @@
   "8821835504734": {
     "destinatario": "ROXANA COSSIO",
     "phone": "098221284",
-    "status": "Tu paquete está en viaje a TREINTA Y TRES",
-    "updated_at": "2026-12-15T19:00:39"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:33"
   },
   "8821835519710": {
     "destinatario": "MÓNICA RODRÍGUEZ",
     "phone": "093867406",
-    "status": "Tu paquete está en viaje a RIVERA DEPOSITO",
-    "updated_at": "2026-12-15T19:00:40"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:34"
   },
   "8821835586854": {
     "destinatario": "JOSE SILVA",
@@ -3020,8 +3020,8 @@
   "8821835665795": {
     "destinatario": "CAROLINA GONZÁLEZ",
     "phone": "091901018",
-    "status": "Tu paquete está en viaje a CENTRO OPERACIONES MVD",
-    "updated_at": "2026-12-15T19:00:40"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:34"
   },
   "8821835771956": {
     "destinatario": "FLORENCIA PÉREZ DA SILVA",
@@ -3050,8 +3050,8 @@
   "8821835854442": {
     "destinatario": "ANTONELLA DE LEÓN",
     "phone": "099437928",
-    "status": "Tu paquete está en viaje a SARANDI DEL YI",
-    "updated_at": "2026-12-15T19:00:40"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:34"
   },
   "8821836001358": {
     "destinatario": "CLAUDIA VIGLIELM",
@@ -3068,8 +3068,8 @@
   "8821836422919": {
     "destinatario": "ALEJANDRA SILVEIRA",
     "phone": "099917027",
-    "status": "Tu paquete está en viaje a MELO",
-    "updated_at": "2026-12-15T19:00:41"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-15T21:00:35"
   },
   "8821837614147": {
     "destinatario": "SOLEDAD AGUILERA",
@@ -3124,6 +3124,36 @@
     "phone": "099652007",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-15T20:00:42"
+  },
+  "8821838856155": {
+    "destinatario": "MARÍA JOSÉ ACOSTA RIVERO",
+    "phone": "091762187",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-15T21:00:35"
+  },
+  "8821838897766": {
+    "destinatario": "ALEJANDRA OSIMANI",
+    "phone": "094679071",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-15T21:00:35"
+  },
+  "8821838952737": {
+    "destinatario": "KATERIN OTERO",
+    "phone": "092352778",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-15T21:00:35"
+  },
+  "8821838999950": {
+    "destinatario": "ANA KAREN GALMARINI",
+    "phone": "091091982",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-15T21:00:36"
+  },
+  "8821839039637": {
+    "destinatario": "CARINA MULLER",
+    "phone": "098834154",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-15T21:00:36"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
