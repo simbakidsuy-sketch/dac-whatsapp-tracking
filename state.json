@@ -2672,8 +2672,8 @@
   "8821816360970": {
     "destinatario": "MARIA EUGENIA ARIAS TOLOSA",
     "phone": "095144022",
-    "status": "Tu paquete se encuentra en MENDOZA",
-    "updated_at": "2026-12-14T15:00:30"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-15T11:00:29"
   },
   "8821816396855": {
     "destinatario": "FLORENCIA HOUJEIJE",
@@ -2756,8 +2756,8 @@
   "8821824569048": {
     "destinatario": "CLARA DELCURTI",
     "phone": "099414343",
-    "status": "Tu paquete está en viaje a SAN JOSE",
-    "updated_at": "2026-12-14T23:00:28"
+    "status": "Tu paquete se encuentra en SAN JOSE",
+    "updated_at": "2026-12-15T11:00:29"
   },
   "8821824607313": {
     "destinatario": "MANUELA LÓPEZ",
@@ -2768,8 +2768,8 @@
   "8821824629087": {
     "destinatario": "GABRIELA RACEDO",
     "phone": "098228032",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-14T14:00:37"
+    "status": "Tu paquete se encuentra en DEPOSITO SALTO",
+    "updated_at": "2026-12-15T11:00:29"
   },
   "8821824838374": {
     "destinatario": "IRIS GRACIELA SORIA",
@@ -2780,14 +2780,14 @@
   "8821827530880": {
     "destinatario": "CAMILA CLAVIJO",
     "phone": "091803964",
-    "status": "Tu paquete está en viaje a MALDONADO",
-    "updated_at": "2026-12-14T23:00:29"
+    "status": "Tu paquete se encuentra en MALDONADO",
+    "updated_at": "2026-12-15T11:00:29"
   },
   "8821827539938": {
     "destinatario": "SILVINA DIAZ GAGNEBIN",
     "phone": "092549096",
-    "status": "Tu paquete está en viaje a COLONIA SHOPPING",
-    "updated_at": "2026-12-14T23:00:31"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-15T11:00:30"
   },
   "8821827546460": {
     "destinatario": "AGUSTINA ROCHA",
@@ -2798,8 +2798,8 @@
   "8821827552355": {
     "destinatario": "ROMINA AMICONE",
     "phone": "099001001",
-    "status": "Tu paquete está en viaje a PARQUE DEL PLATA",
-    "updated_at": "2026-12-14T23:00:32"
+    "status": "Tu paquete se encuentra en PARQUE DEL PLATA",
+    "updated_at": "2026-12-15T11:00:30"
   },
   "8821827558784": {
     "destinatario": "PILAR NAVARRO",
@@ -2810,14 +2810,14 @@
   "8821827566027": {
     "destinatario": "VALENTINA ZINOLA",
     "phone": "091387269",
-    "status": "Tu paquete está en viaje a PANDO",
-    "updated_at": "2026-12-14T23:00:32"
+    "status": "Tu paquete fue validado en nuestro centro de distribución",
+    "updated_at": "2026-12-15T11:00:31"
   },
   "8821829486071": {
     "destinatario": "SILVIA SANCHEZ",
     "phone": "098269990",
-    "status": "Tu paquete está en viaje a CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-14T23:00:34"
+    "status": "Tu paquete fue validado en nuestro centro de distribución",
+    "updated_at": "2026-12-15T11:00:32"
   },
   "8821829489550": {
     "destinatario": "NATALIA MACHADO",
@@ -2834,14 +2834,14 @@
   "8821829498027": {
     "destinatario": "GABRIELA ALVAREZ",
     "phone": "098732119",
-    "status": "Tu paquete está en viaje a DEPOSITO PAYSANDU",
-    "updated_at": "2026-12-14T23:00:36"
+    "status": "Tu paquete se encuentra en DEPOSITO PAYSANDU",
+    "updated_at": "2026-12-15T11:00:32"
   },
   "8821829609035": {
     "destinatario": "ADRIANA FEDORCZUK",
     "phone": "095701010",
-    "status": "Tu paquete está en viaje a CIUDAD DE LA COSTA SHANGRILA",
-    "updated_at": "2026-12-14T23:00:37"
+    "status": "Tu paquete se encuentra en CIUDAD DE LA COSTA SHANGRILA",
+    "updated_at": "2026-12-15T11:00:32"
   },
   "8821829675852": {
     "destinatario": "VANESSA SILVA",
@@ -2864,14 +2864,14 @@
   "8821830051929": {
     "destinatario": "GABRIELA CAMPO",
     "phone": "098432304",
-    "status": "Tu paquete está en viaje a MALDONADO CALLE LUSSICH",
-    "updated_at": "2026-12-14T23:00:38"
+    "status": "Tu paquete se encuentra en MALDONADO",
+    "updated_at": "2026-12-15T11:00:32"
   },
   "8821830106180": {
     "destinatario": "ESTEFANI ARROQUI",
     "phone": "092762526",
-    "status": "Tu paquete está en viaje a TRINIDAD",
-    "updated_at": "2026-12-14T23:00:39"
+    "status": "Tu paquete se encuentra en TRINIDAD",
+    "updated_at": "2026-12-15T11:00:33"
   },
   "8821830514750": {
     "destinatario": "FABIANA SOUZA",
