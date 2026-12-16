@@ -332,8 +332,8 @@
   "8001837537990": {
     "destinatario": "CINTHIA MENA",
     "phone": "097197630",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-16T14:00:46"
+    "status": "Tu paquete está en viaje a PANDO",
+    "updated_at": "2026-12-16T22:00:52"
   },
   "8001843676623": {
     "destinatario": "ELIANA SANTOS",
@@ -2804,8 +2804,8 @@
   "8821827546460": {
     "destinatario": "AGUSTINA ROCHA",
     "phone": "099898223",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-16T20:00:43"
+    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
+    "updated_at": "2026-12-16T22:00:49"
   },
   "8821827552355": {
     "destinatario": "ROMINA AMICONE",
@@ -2888,8 +2888,8 @@
   "8821830514750": {
     "destinatario": "FABIANA SOUZA",
     "phone": "098925921",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-16T16:00:39"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-16T22:00:49"
   },
   "8821830831267": {
     "destinatario": "MELANY SEUGI",
@@ -3008,14 +3008,14 @@
   "8821835519710": {
     "destinatario": "MÓNICA RODRÍGUEZ",
     "phone": "093867406",
-    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
-    "updated_at": "2026-12-16T19:00:29"
+    "status": "Tu paquete quedó listo para retirar en la agencia",
+    "updated_at": "2026-12-16T22:00:50"
   },
   "8821835586854": {
     "destinatario": "JOSE SILVA",
     "phone": "094868550",
-    "status": "Tu paquete se encuentra en SAN CARLOS DAC",
-    "updated_at": "2026-12-16T14:00:44"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-16T22:00:51"
   },
   "8821835625196": {
     "destinatario": "VERÓNICA GARCÍA",
@@ -3026,8 +3026,8 @@
   "8821835665795": {
     "destinatario": "CAROLINA GONZÁLEZ",
     "phone": "091901018",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-16T13:00:47"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-16T22:00:51"
   },
   "8821835771956": {
     "destinatario": "FLORENCIA PÉREZ DA SILVA",
@@ -3104,8 +3104,8 @@
   "8821838535319": {
     "destinatario": "MARÍA JOSE BARRERÉ",
     "phone": "094238365",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-16T14:00:48"
+    "status": "Tu paquete está en viaje a CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-16T22:00:52"
   },
   "8821838546919": {
     "destinatario": "VERONICA ROCA",
@@ -3140,8 +3140,8 @@
   "8821838897766": {
     "destinatario": "ALEJANDRA OSIMANI",
     "phone": "094679071",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-16T14:00:50"
+    "status": "Tu paquete está en viaje a EL PINAR",
+    "updated_at": "2026-12-16T22:00:52"
   },
   "8821838952737": {
     "destinatario": "KATERIN OTERO",
@@ -3194,8 +3194,8 @@
   "8821841324661": {
     "destinatario": "YAZMIN SUÁREZ",
     "phone": "092382391",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-16T14:00:53"
+    "status": "Tu paquete está en viaje a CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-16T22:00:53"
   },
   "8821842388489": {
     "destinatario": "GONZALO NUÑEZ",
