@@ -2906,8 +2906,8 @@
   "8821831820469": {
     "destinatario": "CYNTHIA SILVERA",
     "phone": "092323935",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-16T13:00:44"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-16T21:00:37"
   },
   "8821831931453": {
     "destinatario": "KARINA BOTTARO",
@@ -3226,6 +3226,12 @@
     "phone": "099468338",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-16T18:00:40"
+  },
+  "8821844374411": {
+    "destinatario": "ANACLARA MACHADO",
+    "phone": "099084308",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-16T21:00:38"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
