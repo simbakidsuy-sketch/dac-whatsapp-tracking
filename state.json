@@ -3164,14 +3164,14 @@
   "8821841200636": {
     "destinatario": "SANDRA GARCÍA",
     "phone": "098513983",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-17T15:00:43"
+    "status": "Tu paquete está en viaje a SAN JOSE",
+    "updated_at": "2026-12-17T17:00:43"
   },
   "8821841207050": {
     "destinatario": "JUAN BRUNO PASTORINI",
     "phone": "098567776",
-    "status": "Tu paquete se encuentra en MELO",
-    "updated_at": "2026-12-17T15:00:44"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-17T17:00:43"
   },
   "8821841219213": {
     "destinatario": "ESTEFANIA FERRARI",
@@ -3188,8 +3188,8 @@
   "8821841286380": {
     "destinatario": "NOELIA RUELLA",
     "phone": "098789360",
-    "status": "Tu paquete se encuentra en NUEVA PALMIRA",
-    "updated_at": "2026-12-17T12:00:37"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-17T17:00:43"
   },
   "8821841324661": {
     "destinatario": "YAZMIN SUÁREZ",
@@ -3310,6 +3310,36 @@
     "phone": "093601299",
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-17T15:00:53"
+  },
+  "8821848030277": {
+    "destinatario": "YANINA FERNÁNDEZ",
+    "phone": "094124556",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-17T17:00:44"
+  },
+  "8821848050275": {
+    "destinatario": "CECILIA MOREIRA",
+    "phone": "092407223",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-17T17:00:45"
+  },
+  "8821848102017": {
+    "destinatario": "ZULEMA MONTI",
+    "phone": "099472835",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-17T17:00:45"
+  },
+  "8821848143682": {
+    "destinatario": "PAULA PAGANI",
+    "phone": "098042541",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-17T17:00:45"
+  },
+  "8821848245749": {
+    "destinatario": "LUCIA TARDIZ",
+    "phone": "091406619",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-17T17:00:46"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
