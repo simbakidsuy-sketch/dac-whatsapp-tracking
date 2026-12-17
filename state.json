@@ -2990,8 +2990,8 @@
   "8821835472938": {
     "destinatario": "VALERIA CAMACHO",
     "phone": "099332982",
-    "status": "Tu paquete se encuentra en SAN JOSE",
-    "updated_at": "2026-12-16T11:00:35"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-17T12:00:35"
   },
   "8821835492998": {
     "destinatario": "FABIAN GAGAUZ",
@@ -3116,14 +3116,14 @@
   "8821838563472": {
     "destinatario": "VIRGINIA VILLANUEVA",
     "phone": "098829645",
-    "status": "Tu paquete está en viaje a MALDONADO",
-    "updated_at": "2026-12-16T23:00:56"
+    "status": "Tu paquete se encuentra en MALDONADO",
+    "updated_at": "2026-12-17T12:00:35"
   },
   "8821838577988": {
     "destinatario": "YONATHAN SILVA",
     "phone": "092346542",
-    "status": "Tu paquete está en viaje a TACUAREMBO DEPOSITO",
-    "updated_at": "2026-12-17T11:00:38"
+    "status": "Tu paquete se encuentra en TACUAREMBO DEPOSITO",
+    "updated_at": "2026-12-17T12:00:36"
   },
   "8821838587632": {
     "destinatario": "DANIELA BRACCO",
@@ -3188,8 +3188,8 @@
   "8821841286380": {
     "destinatario": "NOELIA RUELLA",
     "phone": "098789360",
-    "status": "Tu paquete está en viaje a NUEVA PALMIRA",
-    "updated_at": "2026-12-17T11:00:41"
+    "status": "Tu paquete se encuentra en NUEVA PALMIRA",
+    "updated_at": "2026-12-17T12:00:37"
   },
   "8821841324661": {
     "destinatario": "YAZMIN SUÁREZ",
