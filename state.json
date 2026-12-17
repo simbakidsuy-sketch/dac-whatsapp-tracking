@@ -338,8 +338,8 @@
   "8001843676623": {
     "destinatario": "ELIANA SANTOS",
     "phone": "094788268",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-17T15:00:47"
+    "status": "Tu paquete está en viaje a CANELONES",
+    "updated_at": "2026-12-17T22:00:48"
   },
   "8001849574465": {
     "destinatario": "EMILIA ISASTI",
@@ -3164,8 +3164,8 @@
   "8821839039637": {
     "destinatario": "CARINA MULLER",
     "phone": "098834154",
-    "status": "Tu paquete se encuentra en TERMINAL PAYSANDU",
-    "updated_at": "2026-12-17T14:00:58"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-17T22:00:48"
   },
   "8821841200636": {
     "destinatario": "SANDRA GARCÍA",
@@ -3248,8 +3248,8 @@
   "8821846857418": {
     "destinatario": "VIVIANA FLEITAS",
     "phone": "095457862",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-17T15:00:48"
+    "status": "Tu paquete está en viaje a CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-17T22:00:48"
   },
   "8821846874050": {
     "destinatario": "BELEN BRITOS",
@@ -3382,6 +3382,12 @@
     "phone": "096561929",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-17T21:00:52"
+  },
+  "8821850117157": {
+    "destinatario": "GABRIELA MARTINO",
+    "phone": "099065848",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-17T22:00:49"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
