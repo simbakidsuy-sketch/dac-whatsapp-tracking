@@ -3128,8 +3128,8 @@
   "8821838587632": {
     "destinatario": "DANIELA BRACCO",
     "phone": "099652007",
-    "status": "Tu paquete se encuentra en TRES CRUCES",
-    "updated_at": "2026-12-17T15:00:43"
+    "status": "Tu paquete se encuentra en SANTA LUCIA",
+    "updated_at": "2026-12-17T18:00:45"
   },
   "8821838856155": {
     "destinatario": "MARÍA JOSÉ ACOSTA RIVERO",
@@ -3146,8 +3146,8 @@
   "8821838952737": {
     "destinatario": "KATERIN OTERO",
     "phone": "092352778",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-17T14:00:57"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-17T18:00:45"
   },
   "8821838999950": {
     "destinatario": "ANA KAREN GALMARINI",
@@ -3170,8 +3170,8 @@
   "8821841207050": {
     "destinatario": "JUAN BRUNO PASTORINI",
     "phone": "098567776",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-17T17:00:43"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-17T18:00:45"
   },
   "8821841219213": {
     "destinatario": "ESTEFANIA FERRARI",
@@ -3340,6 +3340,12 @@
     "phone": "091406619",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-17T17:00:46"
+  },
+  "8821848329380": {
+    "destinatario": "FLORENCIA FREITAS",
+    "phone": "092354938",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-17T18:00:46"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
