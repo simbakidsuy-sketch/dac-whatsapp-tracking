@@ -2936,8 +2936,8 @@
   "8821833052167": {
     "destinatario": "JESSICA BANCOFF",
     "phone": "091660063",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-17T11:00:37"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-17T13:00:45"
   },
   "8821833127756": {
     "destinatario": "MARTA SOSA COLOMBO",
@@ -3080,20 +3080,20 @@
   "8821837614147": {
     "destinatario": "SOLEDAD AGUILERA",
     "phone": "099902165",
-    "status": "Tu paquete está en viaje a MINAS",
-    "updated_at": "2026-12-17T11:00:38"
+    "status": "Tu paquete se encuentra en MALDONADO",
+    "updated_at": "2026-12-17T13:00:45"
   },
   "8821837675334": {
     "destinatario": "ANA LARRONDA",
     "phone": "098032453",
-    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
-    "updated_at": "2026-12-16T20:00:45"
+    "status": "Tu paquete está en viaje a BATLLE Y ORDONEZ",
+    "updated_at": "2026-12-17T13:00:45"
   },
   "8821838283683": {
     "destinatario": "BLANCA IBAÑEZ",
     "phone": "099406548",
-    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
-    "updated_at": "2026-12-16T20:00:45"
+    "status": "Tu paquete se encuentra en MELO",
+    "updated_at": "2026-12-17T13:00:45"
   },
   "8821838299480": {
     "destinatario": "GIOVANA SOSA",
@@ -3140,8 +3140,8 @@
   "8821838897766": {
     "destinatario": "ALEJANDRA OSIMANI",
     "phone": "094679071",
-    "status": "Tu paquete se encuentra en CIUDAD DE LA COSTA SHANGRILA",
-    "updated_at": "2026-12-17T11:00:39"
+    "status": "Tu paquete se encuentra en EL PINAR",
+    "updated_at": "2026-12-17T13:00:46"
   },
   "8821838952737": {
     "destinatario": "KATERIN OTERO",
