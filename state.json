@@ -338,8 +338,8 @@
   "8001843676623": {
     "destinatario": "ELIANA SANTOS",
     "phone": "094788268",
-    "status": "Tu paquete está en viaje a CANELONES",
-    "updated_at": "2026-12-17T22:00:48"
+    "status": "Tu paquete se encuentra en CANELONES",
+    "updated_at": "2026-12-18T16:00:51"
   },
   "8001849574465": {
     "destinatario": "EMILIA ISASTI",
@@ -3230,8 +3230,8 @@
   "8821843246135": {
     "destinatario": "VANESSA BENTANCORT CARABALLO",
     "phone": "099468338",
-    "status": "Tu paquete está en viaje a CASTILLOS DAC",
-    "updated_at": "2026-12-17T23:00:35"
+    "status": "Tu paquete se encuentra en CASTILLOS DAC",
+    "updated_at": "2026-12-18T16:00:51"
   },
   "8821844374411": {
     "destinatario": "ANACLARA MACHADO",
@@ -3272,8 +3272,8 @@
   "8821846963727": {
     "destinatario": "ELIANA FERREYRA",
     "phone": "099540640",
-    "status": "Tu paquete se encuentra en DOLORES",
-    "updated_at": "2026-12-18T13:00:53"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-18T16:00:52"
   },
   "8821847002298": {
     "destinatario": "ANTONIO CUNEO",
@@ -3290,8 +3290,8 @@
   "8821847039682": {
     "destinatario": "CINDY TORRES CAMACHO",
     "phone": "098558616",
-    "status": "Tu paquete se encuentra en DEPOSITO SALTO",
-    "updated_at": "2026-12-18T11:00:34"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-18T16:00:52"
   },
   "8821847072686": {
     "destinatario": "VIVIANA PÉREZ",
@@ -3484,6 +3484,12 @@
     "phone": "099474398",
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-18T15:01:30"
+  },
+  "8821852938657": {
+    "destinatario": "ALFONSINA VARELA",
+    "phone": "098792593",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-18T16:00:53"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
