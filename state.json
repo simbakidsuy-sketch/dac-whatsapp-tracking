@@ -338,8 +338,8 @@
   "8001843676623": {
     "destinatario": "ELIANA SANTOS",
     "phone": "094788268",
-    "status": "Tu paquete se encuentra en CANELONES",
-    "updated_at": "2026-12-18T16:00:51"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-18T19:01:00"
   },
   "8001849574465": {
     "destinatario": "EMILIA ISASTI",
@@ -2948,8 +2948,8 @@
   "8821833127756": {
     "destinatario": "MARTA SOSA COLOMBO",
     "phone": "099728482",
-    "status": "Tu paquete se encuentra en RIVERA TERMINAL",
-    "updated_at": "2026-12-16T13:00:46"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-18T19:01:00"
   },
   "8821833169372": {
     "destinatario": "ROMINA YABEN",
@@ -3266,8 +3266,8 @@
   "8821846915746": {
     "destinatario": "MARIA BELEN SENA RODRIGUEZ",
     "phone": "098647516",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-18T14:00:50"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-18T19:01:00"
   },
   "8821846963727": {
     "destinatario": "ELIANA FERREYRA",
@@ -3508,6 +3508,12 @@
     "phone": "099029690",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-18T18:00:59"
+  },
+  "8821854218611": {
+    "destinatario": "MARIA ZAS MOREIRA",
+    "phone": "095103516",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-18T19:01:00"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
