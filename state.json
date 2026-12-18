@@ -3074,8 +3074,8 @@
   "8821836399350": {
     "destinatario": "ANDREA FONSECA",
     "phone": "098462629",
-    "status": "Tu paquete se encuentra en MALDONADO",
-    "updated_at": "2026-12-16T11:00:37"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-18T14:00:48"
   },
   "8821836422919": {
     "destinatario": "ALEJANDRA SILVEIRA",
@@ -3104,8 +3104,8 @@
   "8821838299480": {
     "destinatario": "GIOVANA SOSA",
     "phone": "097975852",
-    "status": "Tu paquete está en viaje a LAS PIEDRAS",
-    "updated_at": "2026-12-18T12:00:36"
+    "status": "Tu paquete se encuentra en LAS PIEDRAS",
+    "updated_at": "2026-12-18T14:00:48"
   },
   "8821838535319": {
     "destinatario": "MARÍA JOSE BARRERÉ",
@@ -3116,14 +3116,14 @@
   "8821838546919": {
     "destinatario": "VERONICA ROCA",
     "phone": "099477091",
-    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
-    "updated_at": "2026-12-17T11:00:38"
+    "status": "Tu paquete se encuentra en LAS PIEDRAS",
+    "updated_at": "2026-12-18T14:00:49"
   },
   "8821838563472": {
     "destinatario": "VIRGINIA VILLANUEVA",
     "phone": "098829645",
-    "status": "Tu paquete se encuentra en MALDONADO",
-    "updated_at": "2026-12-17T12:00:35"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-18T14:00:49"
   },
   "8821838577988": {
     "destinatario": "YONATHAN SILVA",
@@ -3260,14 +3260,14 @@
   "8821846900010": {
     "destinatario": "BELEN BRITOS",
     "phone": "098974686",
-    "status": "Tu paquete está en viaje a TERMINAL FLORIDA",
-    "updated_at": "2026-12-18T11:00:33"
+    "status": "Tu paquete se encuentra en TERMINAL FLORIDA",
+    "updated_at": "2026-12-18T14:00:49"
   },
   "8821846915746": {
     "destinatario": "MARIA BELEN SENA RODRIGUEZ",
     "phone": "098647516",
-    "status": "Tu paquete se encuentra en FRAY BENTOS",
-    "updated_at": "2026-12-18T13:00:53"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-18T14:00:50"
   },
   "8821846963727": {
     "destinatario": "ELIANA FERREYRA",
@@ -3296,14 +3296,14 @@
   "8821847072686": {
     "destinatario": "VIVIANA PÉREZ",
     "phone": "099576890",
-    "status": "Tu paquete se encuentra en DEPOSITO MERCEDES",
-    "updated_at": "2026-12-18T11:00:34"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-18T14:00:50"
   },
   "8821847093643": {
     "destinatario": "KARINA FUENTES",
     "phone": "098028318",
-    "status": "Tu paquete está en viaje a TERMINAL FLORIDA",
-    "updated_at": "2026-12-18T11:00:34"
+    "status": "Tu paquete se encuentra en TERMINAL FLORIDA",
+    "updated_at": "2026-12-18T14:00:52"
   },
   "8821847114687": {
     "destinatario": "RICARDO BRAUSE",
@@ -3448,6 +3448,36 @@
     "phone": "098775851",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-18T13:00:57"
+  },
+  "8821852288198": {
+    "destinatario": "GUSTAVO REGUEIRA",
+    "phone": "098377725",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-18T14:00:53"
+  },
+  "8821852316694": {
+    "destinatario": "LAURA PRESTES",
+    "phone": "098449159",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-18T14:00:54"
+  },
+  "8821852337072": {
+    "destinatario": "KATHERINE RODRÍGUEZ",
+    "phone": "091733782",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-18T14:00:54"
+  },
+  "8821852356680": {
+    "destinatario": "MARIELA SEGREDO",
+    "phone": "098079215",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-18T14:00:55"
+  },
+  "8821852409179": {
+    "destinatario": "NICOLAS MORRISON",
+    "phone": "093830810",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-18T14:00:56"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
