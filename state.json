@@ -3284,8 +3284,8 @@
   "8821847021467": {
     "destinatario": "MARIANA MAGUNA",
     "phone": "099310575",
-    "status": "Tu paquete se encuentra en TREINTA Y TRES",
-    "updated_at": "2026-12-18T13:00:54"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-19T14:00:42"
   },
   "8821847039682": {
     "destinatario": "CINDY TORRES CAMACHO",
@@ -3356,14 +3356,14 @@
   "8821848821433": {
     "destinatario": "JESSICA BISTOLFI",
     "phone": "097509148",
-    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
-    "updated_at": "2026-12-19T12:00:36"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-19T14:00:42"
   },
   "8821849517755": {
     "destinatario": "ANTONELLA CANELA",
     "phone": "099853860",
-    "status": "Tu paquete se encuentra en TARARIRAS",
-    "updated_at": "2026-12-19T12:00:37"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-19T14:00:42"
   },
   "8821850010389": {
     "destinatario": "NELLY IBARRA IBARRA",
@@ -3464,8 +3464,8 @@
   "8821852337072": {
     "destinatario": "KATHERINE RODRÍGUEZ",
     "phone": "091733782",
-    "status": "Tu paquete está en viaje a MALDONADO CALLE LUSSICH",
-    "updated_at": "2026-12-19T11:00:39"
+    "status": "Tu paquete se encuentra en MALDONADO CALLE LUSSICH",
+    "updated_at": "2026-12-19T14:00:43"
   },
   "8821852356680": {
     "destinatario": "MARIELA SEGREDO",
@@ -3586,6 +3586,12 @@
     "phone": "098287841",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-19T13:00:52"
+  },
+  "8821857450730": {
+    "destinatario": "LAURA OLAZA",
+    "phone": "099300560",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-19T14:00:50"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
