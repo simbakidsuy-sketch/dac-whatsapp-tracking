@@ -3092,8 +3092,8 @@
   "8821837675334": {
     "destinatario": "ANA LARRONDA",
     "phone": "098032453",
-    "status": "Tu paquete se encuentra en BATLLE Y ORDONEZ",
-    "updated_at": "2026-12-17T21:00:51"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-19T17:00:45"
   },
   "8821838283683": {
     "destinatario": "BLANCA IBAÑEZ",
@@ -3218,8 +3218,8 @@
   "8821843128388": {
     "destinatario": "NATALIA PLAVAN",
     "phone": "099302461",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-19T13:00:49"
+    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
+    "updated_at": "2026-12-19T17:00:46"
   },
   "8821843189178": {
     "destinatario": "MARIA LARA SILVERA",
@@ -3356,8 +3356,8 @@
   "8821848821433": {
     "destinatario": "JESSICA BISTOLFI",
     "phone": "097509148",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-19T14:00:42"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-19T17:00:46"
   },
   "8821849517755": {
     "destinatario": "ANTONELLA CANELA",
