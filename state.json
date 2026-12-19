@@ -344,8 +344,8 @@
   "8001849574465": {
     "destinatario": "EMILIA ISASTI",
     "phone": "099939737",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-18T15:01:15"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-19T13:00:49"
   },
   "8821381103186": {
     "destinatario": "JURI SILVA",
@@ -2954,8 +2954,8 @@
   "8821833169372": {
     "destinatario": "ROMINA YABEN",
     "phone": "098666853",
-    "status": "Tu paquete se encuentra en DEPOSITO DURAZNO",
-    "updated_at": "2026-12-16T11:00:33"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-19T13:00:48"
   },
   "8821833184927": {
     "destinatario": "SANTIAGO MALIAN",
@@ -3074,8 +3074,8 @@
   "8821836399350": {
     "destinatario": "ANDREA FONSECA",
     "phone": "098462629",
-    "status": "Tu paquete quedó listo para retirar en la agencia",
-    "updated_at": "2026-12-19T11:00:33"
+    "status": "Tu paquete está listo para entregar en MALDONADO. Por consulta de ubicación y horario de la Agencia puede ingresar a nuestro sitio web www.dac.com.uy",
+    "updated_at": "2026-12-19T13:00:48"
   },
   "8821836422919": {
     "destinatario": "ALEJANDRA SILVEIRA",
@@ -3140,8 +3140,8 @@
   "8821838856155": {
     "destinatario": "MARÍA JOSÉ ACOSTA RIVERO",
     "phone": "091762187",
-    "status": "Tu paquete se encuentra en MELO",
-    "updated_at": "2026-12-17T14:00:56"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-19T13:00:48"
   },
   "8821838897766": {
     "destinatario": "ALEJANDRA OSIMANI",
@@ -3212,14 +3212,14 @@
   "8821843107719": {
     "destinatario": "NELIDA ANA MARTINS",
     "phone": "091070356",
-    "status": "Tu paquete está en viaje a MALDONADO CALLE LUSSICH",
-    "updated_at": "2026-12-17T23:00:35"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-19T13:00:48"
   },
   "8821843128388": {
     "destinatario": "NATALIA PLAVAN",
     "phone": "099302461",
-    "status": "Tu paquete se encuentra en EL PINAR",
-    "updated_at": "2026-12-18T21:00:32"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-19T13:00:49"
   },
   "8821843189178": {
     "destinatario": "MARIA LARA SILVERA",
@@ -3278,8 +3278,8 @@
   "8821847002298": {
     "destinatario": "ANTONIO CUNEO",
     "phone": "096839906",
-    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
-    "updated_at": "2026-12-17T20:00:54"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-19T13:00:49"
   },
   "8821847021467": {
     "destinatario": "MARIANA MAGUNA",
@@ -3326,8 +3326,8 @@
   "8821848050275": {
     "destinatario": "CECILIA MOREIRA",
     "phone": "092407223",
-    "status": "Tu paquete está en viaje a DURAZNO TERMINAL",
-    "updated_at": "2026-12-19T11:00:35"
+    "status": "Tu paquete se encuentra en DURAZNO TERMINAL",
+    "updated_at": "2026-12-19T13:00:49"
   },
   "8821848102017": {
     "destinatario": "ZULEMA MONTI",
@@ -3404,8 +3404,8 @@
   "8821851934786": {
     "destinatario": "GLADYS FAGUNDEZ",
     "phone": "091638814",
-    "status": "Tu paquete se encuentra en DEPOSITO PAYSANDU",
-    "updated_at": "2026-12-19T11:00:37"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-19T13:00:49"
   },
   "8821851941713": {
     "destinatario": "MILAGROS GUTIERREZ",
@@ -3446,14 +3446,14 @@
   "8821852085138": {
     "destinatario": "CAMILA BENELLI",
     "phone": "098775851",
-    "status": "Tu paquete se encuentra en DEPOSITO SALTO",
-    "updated_at": "2026-12-19T11:00:38"
+    "status": "Tu paquete se encuentra en SALTO TERMINAL",
+    "updated_at": "2026-12-19T13:00:50"
   },
   "8821852288198": {
     "destinatario": "GUSTAVO REGUEIRA",
     "phone": "098377725",
-    "status": "Tu paquete se encuentra en DEPOSITO SALTO",
-    "updated_at": "2026-12-19T11:00:39"
+    "status": "Tu paquete se encuentra en SALTO TERMINAL",
+    "updated_at": "2026-12-19T13:00:50"
   },
   "8821852316694": {
     "destinatario": "LAURA PRESTES",
@@ -3550,6 +3550,42 @@
     "phone": "098555142",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-18T21:00:35"
+  },
+  "8821857199840": {
+    "destinatario": "MARIA XIMENA MEDEIRO",
+    "phone": "095529110",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-19T13:00:50"
+  },
+  "8821857214390": {
+    "destinatario": "MARÍA JOSÉ CALDERÓN SENA",
+    "phone": "098513290",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-19T13:00:51"
+  },
+  "8821857228727": {
+    "destinatario": "EUGENIA GONZLEZ",
+    "phone": "098442668",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-19T13:00:51"
+  },
+  "8821857252176": {
+    "destinatario": "EVELYN PADILLA",
+    "phone": "094950256",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-19T13:00:51"
+  },
+  "8821857325252": {
+    "destinatario": "SOLEDAD OLARIAGA",
+    "phone": "092370362",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-19T13:00:51"
+  },
+  "8821857342757": {
+    "destinatario": "JOSEFINA RODRÍGUEZ",
+    "phone": "098287841",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-19T13:00:52"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
