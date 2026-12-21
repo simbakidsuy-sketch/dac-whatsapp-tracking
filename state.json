@@ -3332,8 +3332,8 @@
   "8821848030277": {
     "destinatario": "YANINA FERNÁNDEZ",
     "phone": "094124556",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-21T13:00:46"
+    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
+    "updated_at": "2026-12-21T20:00:37"
   },
   "8821848050275": {
     "destinatario": "CECILIA MOREIRA",
@@ -3356,8 +3356,8 @@
   "8821848245749": {
     "destinatario": "LUCIA TARDIZ",
     "phone": "091406619",
-    "status": "Tu paquete se encuentra en PASO DE LOS TOROS",
-    "updated_at": "2026-12-19T11:00:35"
+    "status": "Tu paquete está en viaje a DEPOSITO DURAZNO",
+    "updated_at": "2026-12-21T20:00:38"
   },
   "8821848329380": {
     "destinatario": "FLORENCIA FREITAS",
@@ -3398,8 +3398,8 @@
   "8821850117157": {
     "destinatario": "GABRIELA MARTINO",
     "phone": "099065848",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-21T19:00:29"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-21T20:00:39"
   },
   "8821851915573": {
     "destinatario": "JOHANNES HAMM",
@@ -3506,14 +3506,14 @@
   "8821853795425": {
     "destinatario": "LORENA ALVEZ",
     "phone": "098140380",
-    "status": "Tu paquete está en viaje a SALTO TERMINAL",
-    "updated_at": "2026-12-21T19:00:29"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-21T20:00:40"
   },
   "8821853838713": {
     "destinatario": "JESSICA GONZALEZ",
     "phone": "099985636",
-    "status": "Tu paquete está en viaje a DEPOSITO ARTIGAS",
-    "updated_at": "2026-12-21T19:00:29"
+    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
+    "updated_at": "2026-12-21T20:00:40"
   },
   "8821853950526": {
     "destinatario": "CINDY WOELCKE",
@@ -3958,6 +3958,30 @@
     "phone": "099874235",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-21T19:00:30"
+  },
+  "8821864894523": {
+    "destinatario": "AGUSTINA PERAZA",
+    "phone": "091336784",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T20:00:40"
+  },
+  "8821864913391": {
+    "destinatario": "MARIA PEREIRA",
+    "phone": "099356673",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T20:00:41"
+  },
+  "8821864928466": {
+    "destinatario": "LOURDES ROSSANO",
+    "phone": "098173837",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T20:00:42"
+  },
+  "8821864946939": {
+    "destinatario": "VALENTINA GONDOLVEO",
+    "phone": "099892648",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T20:00:42"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
