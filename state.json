@@ -3230,8 +3230,8 @@
   "8821843189178": {
     "destinatario": "MARIA LARA SILVERA",
     "phone": "099931099",
-    "status": "Tu paquete se encuentra en ROCHA DAC",
-    "updated_at": "2026-12-18T12:00:37"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-21T14:00:48"
   },
   "8821843246135": {
     "destinatario": "VANESSA BENTANCORT CARABALLO",
@@ -3374,8 +3374,8 @@
   "8821850010389": {
     "destinatario": "NELLY IBARRA IBARRA",
     "phone": "094048458",
-    "status": "Tu paquete se encuentra en PAN DE AZUCAR DAC",
-    "updated_at": "2026-12-21T13:00:47"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-21T14:00:50"
   },
   "8821850034043": {
     "destinatario": "VICTORIA MARTINELLI",
@@ -3392,8 +3392,8 @@
   "8821850117157": {
     "destinatario": "GABRIELA MARTINO",
     "phone": "099065848",
-    "status": "Tu paquete está en viaje a CHUY DAC",
-    "updated_at": "2026-12-21T11:00:34"
+    "status": "Tu paquete se encuentra en CHUY DAC",
+    "updated_at": "2026-12-21T14:00:50"
   },
   "8821851915573": {
     "destinatario": "JOHANNES HAMM",
@@ -3428,8 +3428,8 @@
   "8821852024477": {
     "destinatario": "MARÍANGEL RODRÍGUEZ",
     "phone": "098290714",
-    "status": "Tu paquete está en viaje a SARANDI DEL YI",
-    "updated_at": "2026-12-19T11:00:37"
+    "status": "Tu paquete se encuentra en SARANDI DEL YI",
+    "updated_at": "2026-12-21T14:00:50"
   },
   "8821852045876": {
     "destinatario": "LUCIA BARROTTI",
@@ -3820,6 +3820,30 @@
     "phone": "099906123",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-21T13:00:52"
+  },
+  "8821861672796": {
+    "destinatario": "MARÍA EMILIA BENTANCOURT",
+    "phone": "099910865",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T14:00:51"
+  },
+  "8821861757581": {
+    "destinatario": "MARIANA VEGA",
+    "phone": "099906123",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T14:00:51"
+  },
+  "8821861799694": {
+    "destinatario": "NOELIA PUGLISI",
+    "phone": "094005494",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T14:00:51"
+  },
+  "8821861990610": {
+    "destinatario": "KAREN PELUA",
+    "phone": "094476894",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T14:00:52"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
