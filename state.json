@@ -3308,8 +3308,8 @@
   "8821847093643": {
     "destinatario": "KARINA FUENTES",
     "phone": "098028318",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-21T15:00:33"
+    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
+    "updated_at": "2026-12-21T16:00:35"
   },
   "8821847114687": {
     "destinatario": "RICARDO BRAUSE",
@@ -3386,8 +3386,8 @@
   "8821850079722": {
     "destinatario": "MACARENA BOGGIO",
     "phone": "096561929",
-    "status": "Tu paquete está en viaje a SAN JOSE",
-    "updated_at": "2026-12-21T13:00:47"
+    "status": "Tu paquete se encuentra en SAN JOSE",
+    "updated_at": "2026-12-21T16:00:35"
   },
   "8821850117157": {
     "destinatario": "GABRIELA MARTINO",
@@ -3482,8 +3482,8 @@
   "8821852409179": {
     "destinatario": "NICOLAS MORRISON",
     "phone": "093830810",
-    "status": "Tu paquete está en viaje a SAN JOSE",
-    "updated_at": "2026-12-21T13:00:48"
+    "status": "Tu paquete se encuentra en SAN JOSE",
+    "updated_at": "2026-12-21T16:00:36"
   },
   "8821852519076": {
     "destinatario": "KARINA FIJIAN",
@@ -3898,6 +3898,24 @@
     "phone": "099164495",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-21T15:00:39"
+  },
+  "8821862749176": {
+    "destinatario": "MARIANGEL BENTANCOR",
+    "phone": "098199288",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T16:00:36"
+  },
+  "8821862895721": {
+    "destinatario": "PAOLA GRENO DIALOY",
+    "phone": "099544631",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T16:00:36"
+  },
+  "8821863023272": {
+    "destinatario": "NATALIA YANEL CASTRO BARBOZA",
+    "phone": "093891705",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-21T16:00:37"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
