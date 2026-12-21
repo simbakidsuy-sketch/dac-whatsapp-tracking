@@ -114,6 +114,13 @@ GUIAS_CORREGIDAS = {
     "8821764275766": "099565921",  # LAURA JORAJURIA: en DAC quedo 099535921 (de otra persona); el correcto es este (27/11/2026)
 }
 
+# Telefonos mal cargados en DAC -> telefono correcto. Sirve aunque todavia no
+# sepamos el numero de guia: cualquier guia con el telefono de la izquierda
+# se avisa al de la derecha.
+TELEFONOS_CORREGIDOS = {
+    "099874238": "099874235",  # LORENA SILVERA: se cargo mal en DAC (21/12/2026)
+}
+
 
 # Horario en el que esta permitido correr el script y mandar WhatsApp a los
 # clientes (hora de Uruguay). Fuera de este horario el script no consulta DAC
@@ -461,6 +468,15 @@ def main() -> int:
         registro_previo = estado_guardado.get(k_guia, {})
         if not telefono:
             telefono = registro_previo.get("phone")
+
+        # Telefonos mal cargados (ver TELEFONOS_CORREGIDOS arriba).
+        if telefono:
+            solo_digitos = "".join(ch for ch in str(telefono) if ch.isdigit())
+            for tel_malo, tel_bueno in TELEFONOS_CORREGIDOS.items():
+                if solo_digitos.endswith(tel_malo.lstrip("0")):
+                    log(f"  Guia {k_guia}: telefono corregido {telefono} -> {tel_bueno}")
+                    telefono = tel_bueno
+                    break
 
         # Correcciones manuales (ver GUIAS_CORREGIDAS arriba).
         avisos_desactivados = False
