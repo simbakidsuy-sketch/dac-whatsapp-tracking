@@ -3578,8 +3578,8 @@
   "8821857199840": {
     "destinatario": "MARIA XIMENA MEDEIRO",
     "phone": "095529110",
-    "status": "Tu paquete está en viaje a PARQUE DEL PLATA",
-    "updated_at": "2026-12-22T17:00:37"
+    "status": "Tu paquete se encuentra en PARQUE DEL PLATA",
+    "updated_at": "2026-12-22T20:00:36"
   },
   "8821857214390": {
     "destinatario": "MARÍA JOSÉ CALDERÓN SENA",
@@ -3740,8 +3740,8 @@
   "8821861111726": {
     "destinatario": "ROMINA DÍAZ PLADA",
     "phone": "093657347",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-22T13:00:32"
+    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
+    "updated_at": "2026-12-22T20:00:36"
   },
   "8821861116579": {
     "destinatario": "GABRIELA MARTINEZ",
@@ -4174,6 +4174,12 @@
     "phone": "098248733",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-22T19:01:08"
+  },
+  "8821870843570": {
+    "destinatario": "RUTH MORALES",
+    "phone": "097910337",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-22T20:00:36"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
