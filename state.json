@@ -3674,8 +3674,8 @@
   "8821859799696": {
     "destinatario": "CECILIA HUSMAN",
     "phone": "098122120",
-    "status": "Tu paquete se encuentra en CANELONES",
-    "updated_at": "2026-12-22T12:00:37"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-23T20:00:29"
   },
   "8821859810682": {
     "destinatario": "GABRIELA SILVA",
@@ -3860,8 +3860,8 @@
   "8821861990610": {
     "destinatario": "KAREN PELUA",
     "phone": "094476894",
-    "status": "Tu paquete se encuentra en PAN DE AZUCAR DAC",
-    "updated_at": "2026-12-22T17:00:41"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-23T20:00:30"
   },
   "8821862104733": {
     "destinatario": "SANDRA RODRIGUEZ",
@@ -3950,8 +3950,8 @@
   "8821863815220": {
     "destinatario": "AIDA FRANCO",
     "phone": "092719635",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-23T16:00:51"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-23T20:00:30"
   },
   "8821863885269": {
     "destinatario": "GIMENA CAMISA",
@@ -3962,8 +3962,8 @@
   "8821864107427": {
     "destinatario": "LORENA CHAMBON",
     "phone": "091084199",
-    "status": "Tu paquete se encuentra en TARARIRAS",
-    "updated_at": "2026-12-23T12:00:52"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-23T20:00:31"
   },
   "8821864169429": {
     "destinatario": "LORENA SILVERA",
@@ -4070,8 +4070,8 @@
   "8821868486519": {
     "destinatario": "DIEGO SENCION",
     "phone": "099874251",
-    "status": "Tu paquete se encuentra en AGENCIA JOSE PEDRO VARELA",
-    "updated_at": "2026-12-23T15:00:45"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-23T20:00:31"
   },
   "8821868507943": {
     "destinatario": "FERNANDO GUEVARA",
@@ -4088,8 +4088,8 @@
   "8821868568163": {
     "destinatario": "SOL CRISTALLINI",
     "phone": "098871305",
-    "status": "Tu paquete se encuentra en JUAN LACAZE",
-    "updated_at": "2026-12-23T13:00:47"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-23T20:00:31"
   },
   "8821868597276": {
     "destinatario": "ELENA CANTOS",
@@ -4106,8 +4106,8 @@
   "8821868672628": {
     "destinatario": "ANALÍ RUIZ",
     "phone": "099256908",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-23T16:00:52"
+    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
+    "updated_at": "2026-12-23T20:00:32"
   },
   "8821868732322": {
     "destinatario": "TANIA OESTRICH",
@@ -4130,8 +4130,8 @@
   "8821868872949": {
     "destinatario": "LAURA ESPINOSA",
     "phone": "098939142",
-    "status": "Tu paquete está en viaje a CERRO CHATO",
-    "updated_at": "2026-12-23T14:00:49"
+    "status": "Tu paquete se encuentra en CERRO CHATO",
+    "updated_at": "2026-12-23T20:00:32"
   },
   "8821869078279": {
     "destinatario": "JESSICA MEDINA",
