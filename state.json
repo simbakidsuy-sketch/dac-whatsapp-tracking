@@ -3674,8 +3674,8 @@
   "8821859799696": {
     "destinatario": "CECILIA HUSMAN",
     "phone": "098122120",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-23T20:00:29"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-23T21:00:34"
   },
   "8821859810682": {
     "destinatario": "GABRIELA SILVA",
@@ -3752,8 +3752,8 @@
   "8821861121133": {
     "destinatario": "AGUSTINA FABREGAT",
     "phone": "091271178",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-23T13:00:44"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-23T21:00:35"
   },
   "8821861271246": {
     "destinatario": "ALEJANDRA ZUGARRAMURDI CAMPBELL",
@@ -4094,8 +4094,8 @@
   "8821868597276": {
     "destinatario": "ELENA CANTOS",
     "phone": "098177138",
-    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
-    "updated_at": "2026-12-23T17:00:47"
+    "status": "Tu paquete se encuentra en SALTO CERRITO",
+    "updated_at": "2026-12-23T21:00:35"
   },
   "8821868618123": {
     "destinatario": "CAMILA VIERA",
