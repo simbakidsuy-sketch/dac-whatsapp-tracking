@@ -356,8 +356,8 @@
   "8001864438151": {
     "destinatario": "XIMENA MARTINEZ SANTURIO",
     "phone": "091792004",
-    "status": "Tu paquete se encuentra en DEPOSITO SALTO",
-    "updated_at": "2026-12-23T14:00:46"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-24T14:00:44"
   },
   "8001870124523": {
     "destinatario": "DAYANA DE LEON",
@@ -368,8 +368,8 @@
   "8001870144377": {
     "destinatario": "DAYANA DE LEON",
     "phone": "092415096",
-    "status": "Tu paquete fue validado en nuestro centro de distribución",
-    "updated_at": "2026-12-24T11:00:43"
+    "status": "Tu paquete se encuentra en BARROS BLANCOS",
+    "updated_at": "2026-12-24T14:00:45"
   },
   "8821381103186": {
     "destinatario": "JURI SILVA",
@@ -3920,14 +3920,14 @@
   "8821862749176": {
     "destinatario": "MARIANGEL BENTANCOR",
     "phone": "098199288",
-    "status": "Tu paquete se encuentra en PARQUE DEL PLATA",
-    "updated_at": "2026-12-23T22:00:44"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-24T14:00:44"
   },
   "8821862895721": {
     "destinatario": "PAOLA GRENO DIALOY",
     "phone": "099544631",
-    "status": "Tu paquete se encuentra en NUEVA PALMIRA",
-    "updated_at": "2026-12-22T11:00:55"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-24T14:00:44"
   },
   "8821863023272": {
     "destinatario": "NATALIA YANEL CASTRO BARBOZA",
@@ -3986,8 +3986,8 @@
   "8821864928466": {
     "destinatario": "LOURDES ROSSANO",
     "phone": "098173837",
-    "status": "Tu paquete está en viaje a DEPOSITO DURAZNO",
-    "updated_at": "2026-12-23T11:00:35"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-24T14:00:44"
   },
   "8821864946939": {
     "destinatario": "VALENTINA GONDOLVEO",
@@ -4148,8 +4148,8 @@
   "8821870007195": {
     "destinatario": "MARÍA SOFÍA VITANCURT CASANYES",
     "phone": "098542031",
-    "status": "Tu paquete se encuentra en ROCHA DAC",
-    "updated_at": "2026-12-24T12:00:46"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-24T14:00:45"
   },
   "8821870015451": {
     "destinatario": "LAURA CASTRO",
