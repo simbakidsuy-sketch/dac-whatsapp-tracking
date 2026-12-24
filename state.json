@@ -3722,8 +3722,8 @@
   "8821861093958": {
     "destinatario": "NATALI CORREA",
     "phone": "092120756",
-    "status": "Disculpas, no alcanzamos a entregar tu paquete, nuevamente saldrá a reparto",
-    "updated_at": "2026-12-24T11:00:39"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-24T13:00:44"
   },
   "8821861097988": {
     "destinatario": "ROSINA FRANCO",
@@ -3812,8 +3812,8 @@
   "8821861399848": {
     "destinatario": "JIMENA CHAVES",
     "phone": "098503183",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-24T12:00:44"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-24T13:00:45"
   },
   "8821861408080": {
     "destinatario": "SANTIAGO MACHADO",
@@ -4100,8 +4100,8 @@
   "8821868618123": {
     "destinatario": "CAMILA VIERA",
     "phone": "093367166",
-    "status": "Tu paquete se encuentra en EL PINAR",
-    "updated_at": "2026-12-23T14:00:48"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-24T13:00:45"
   },
   "8821868672628": {
     "destinatario": "ANALÍ RUIZ",
@@ -4136,8 +4136,8 @@
   "8821869078279": {
     "destinatario": "JESSICA MEDINA",
     "phone": "092832578",
-    "status": "Tu paquete está en viaje a PIRIAPOLIS",
-    "updated_at": "2026-12-23T11:00:42"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-24T13:00:45"
   },
   "8821869178659": {
     "destinatario": "ELIZABETH MALVAREZ",
@@ -4226,14 +4226,14 @@
   "8821873899659": {
     "destinatario": "YENIFER ALEJANDRA",
     "phone": "095510352",
-    "status": "Tu paquete está en viaje a MELO",
-    "updated_at": "2026-12-24T11:00:46"
+    "status": "Tu paquete se encuentra en MELO",
+    "updated_at": "2026-12-24T13:00:45"
   },
   "8821873945579": {
     "destinatario": "LUCIA PERDOMO",
     "phone": "094995541",
-    "status": "Tu paquete se encuentra en PARQUE DEL PLATA",
-    "updated_at": "2026-12-24T11:00:47"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-24T13:00:45"
   },
   "8821873986674": {
     "destinatario": "ESTEBAN CAIRUS",
