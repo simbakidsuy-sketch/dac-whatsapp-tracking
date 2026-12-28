@@ -4250,8 +4250,8 @@
   "8821874014461": {
     "destinatario": "STEPHANIE GENTIEU",
     "phone": "099652708",
-    "status": "Tu paquete se encuentra en PARQUE DEL PLATA",
-    "updated_at": "2026-12-24T15:00:44"
+    "status": "Tu paquete se encuentra en FALTAN DATOS NHR",
+    "updated_at": "2026-12-28T19:00:37"
   },
   "8821874628829": {
     "destinatario": "NATALIA ALVAREZ",
@@ -4408,6 +4408,18 @@
     "phone": "095584843",
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-28T16:00:41"
+  },
+  "8821884291657": {
+    "destinatario": "DANIELA PEREIRA",
+    "phone": "091219470",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T19:00:37"
+  },
+  "8821884618314": {
+    "destinatario": "ALEJANDRA MACARIN",
+    "phone": "098598656",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T19:00:37"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
