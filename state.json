@@ -4196,8 +4196,8 @@
   "8821873321364": {
     "destinatario": "YOANA WIBMER",
     "phone": "098706859",
-    "status": "Tu paquete se encuentra en COLONIA VALDENSE",
-    "updated_at": "2026-12-28T17:00:36"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-28T20:00:33"
   },
   "8821873355935": {
     "destinatario": "JUAN SECCO",
@@ -4420,6 +4420,12 @@
     "phone": "098598656",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-28T19:00:37"
+  },
+  "8821885134764": {
+    "destinatario": "GONZALO GONZÁLEZ",
+    "phone": "092955925",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T20:00:33"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
