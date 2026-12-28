@@ -377,6 +377,12 @@
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-28T16:00:41"
   },
+  "8001885935326": {
+    "destinatario": "MAGDALENA BAROFFIO NEGRIN",
+    "phone": "097099474",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T22:00:36"
+  },
   "8821381103186": {
     "destinatario": "JURI SILVA",
     "phone": null,
@@ -4468,6 +4474,48 @@
     "phone": "098614082",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-28T21:00:40"
+  },
+  "8821885824589": {
+    "destinatario": "ALBA CABALLERO",
+    "phone": "095590767",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T22:00:36"
+  },
+  "8821885867487": {
+    "destinatario": "MARIA DANIELA HERNÁNDEZ",
+    "phone": "+598 98 569 083",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T22:00:36"
+  },
+  "8821885905314": {
+    "destinatario": "JULIA ALMADA",
+    "phone": "092021299",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T22:00:36"
+  },
+  "8821885957496": {
+    "destinatario": "NATALIA DELGADO DELGADO",
+    "phone": "091250847",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T22:00:37"
+  },
+  "8821885977946": {
+    "destinatario": "YESSICA PEREYRA",
+    "phone": "099935896",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T22:00:37"
+  },
+  "8821885997242": {
+    "destinatario": "FLORENCIA EIRIN",
+    "phone": "099494038",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T22:00:37"
+  },
+  "8821886019194": {
+    "destinatario": "MARÍA ALZATE",
+    "phone": "098469456",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-28T22:00:38"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
