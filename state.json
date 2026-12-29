@@ -4376,8 +4376,8 @@
   "8821882648425": {
     "destinatario": "MARÍA JOSÉ ALZUGARAY",
     "phone": "098178058",
-    "status": "Tu paquete se encuentra en TACUAREMBO DEPOSITO",
-    "updated_at": "2026-12-29T12:00:41"
+    "status": "Tu paquete se encuentra en ABUS TERMINAL TBO",
+    "updated_at": "2026-12-29T13:00:31"
   },
   "8821882678626": {
     "destinatario": "MIRIAM NEVE",
@@ -4516,6 +4516,12 @@
     "phone": "098469456",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-28T22:00:38"
+  },
+  "8821887386018": {
+    "destinatario": "CECILIA VILASECA",
+    "phone": "098247707",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-29T13:00:31"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
