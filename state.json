@@ -380,8 +380,8 @@
   "8001885935326": {
     "destinatario": "MAGDALENA BAROFFIO NEGRIN",
     "phone": "097099474",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T22:00:36"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:47"
   },
   "8821381103186": {
     "destinatario": "JURI SILVA",
@@ -4286,8 +4286,8 @@
   "8821882110961": {
     "destinatario": "ANTONELLA CABRERA",
     "phone": "098777577",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-29T14:00:52"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-29T16:00:40"
   },
   "8821882122178": {
     "destinatario": "ELOISA PÉREZ",
@@ -4304,8 +4304,8 @@
   "8821882205541": {
     "destinatario": "MELANY GONZALEZ",
     "phone": "098071247",
-    "status": "Tu paquete se encuentra en TREINTA Y TRES",
-    "updated_at": "2026-12-29T11:00:51"
+    "status": "Tu paquete está en viaje a CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:41"
   },
   "8821882217688": {
     "destinatario": "VIRGINIA CABRAL",
@@ -4382,8 +4382,8 @@
   "8821882678626": {
     "destinatario": "MIRIAM NEVE",
     "phone": "095971952",
-    "status": "Tu paquete se encuentra en LAS PIEDRAS",
-    "updated_at": "2026-12-29T15:00:43"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-29T16:00:41"
   },
   "8821882701737": {
     "destinatario": "BETINA MARTINEZ",
@@ -4418,152 +4418,158 @@
   "8821884291657": {
     "destinatario": "DANIELA PEREIRA",
     "phone": "091219470",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T19:00:37"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:41"
   },
   "8821884618314": {
     "destinatario": "ALEJANDRA MACARIN",
     "phone": "098598656",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T19:00:37"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:42"
   },
   "8821885134764": {
     "destinatario": "GONZALO GONZÁLEZ",
     "phone": "092955925",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T20:00:33"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:42"
   },
   "8821885370464": {
     "destinatario": "MARCELO LAXAGUE",
     "phone": "096232925",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T21:00:38"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:43"
   },
   "8821885392333": {
     "destinatario": "JESSICA MARTÍNEZ",
     "phone": "091520996",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T21:00:38"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:44"
   },
   "8821885411257": {
     "destinatario": "MARTHA LAZO",
     "phone": "091791003",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T21:00:38"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:44"
   },
   "8821885424916": {
     "destinatario": "MICAELA NUÑEZ",
     "phone": "091376807",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T21:00:39"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:44"
   },
   "8821885502148": {
     "destinatario": "ALEJANDRA RODRIGUEZ",
     "phone": "098320187",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T21:00:39"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:45"
   },
   "8821885521844": {
     "destinatario": "ELIANA MACHADO",
     "phone": "097289690",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T21:00:39"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:45"
   },
   "8821885534977": {
     "destinatario": "IGNACIO FOSSATI",
     "phone": "098614082",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T21:00:40"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:45"
   },
   "8821885824589": {
     "destinatario": "ALBA CABALLERO",
     "phone": "095590767",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T22:00:36"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:46"
   },
   "8821885867487": {
     "destinatario": "MARIA DANIELA HERNÁNDEZ",
     "phone": "+598 98 569 083",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T22:00:36"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:46"
   },
   "8821885905314": {
     "destinatario": "JULIA ALMADA",
     "phone": "092021299",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T22:00:36"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:47"
   },
   "8821885957496": {
     "destinatario": "NATALIA DELGADO DELGADO",
     "phone": "091250847",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T22:00:37"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:47"
   },
   "8821885977946": {
     "destinatario": "YESSICA PEREYRA",
     "phone": "099935896",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T22:00:37"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:47"
   },
   "8821885997242": {
     "destinatario": "FLORENCIA EIRIN",
     "phone": "099494038",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T22:00:37"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:48"
   },
   "8821886019194": {
     "destinatario": "MARÍA ALZATE",
     "phone": "098469456",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-28T22:00:38"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:48"
   },
   "8821887386018": {
     "destinatario": "CECILIA VILASECA",
     "phone": "098247707",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-29T13:00:31"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:48"
   },
   "8821887406196": {
     "destinatario": "ROMINA SOSA",
     "phone": "092359632",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-29T14:00:55"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:49"
   },
   "8821887421975": {
     "destinatario": "DANIELA CARRO",
     "phone": "099083944",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-29T14:00:55"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:49"
   },
   "8821887435390": {
     "destinatario": "DAIANA PONS",
     "phone": "098729236",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-29T14:00:56"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:50"
   },
   "8821887470998": {
     "destinatario": "CAROLINA VERGARA",
     "phone": "091918688",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-29T14:00:57"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:50"
   },
   "8821887491986": {
     "destinatario": "PAULA CORREA",
     "phone": "095893849",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-29T14:00:57"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:50"
   },
   "8821887519576": {
     "destinatario": "ANDREA PURTSCHER",
     "phone": "091601571",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-29T14:00:58"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:51"
   },
   "8821887733626": {
     "destinatario": "WALKIRIA DÍAZ",
     "phone": "097843516",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-29T15:00:44"
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:52"
+  },
+  "8821888179753": {
+    "destinatario": "FLAVIA ROSAS",
+    "phone": "092912923",
+    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
+    "updated_at": "2026-12-29T16:00:52"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
