@@ -4571,6 +4571,18 @@
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-29T16:00:52"
   },
+  "8821889083464": {
+    "destinatario": "ALDO BARRIOS CLAVIJO",
+    "phone": "098141543",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-29T18:00:44"
+  },
+  "8821889116141": {
+    "destinatario": "CAMILA MONTERO",
+    "phone": "091261565",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-29T18:00:45"
+  },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
     "phone": null,
