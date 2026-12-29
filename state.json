@@ -4298,8 +4298,8 @@
   "8821882193481": {
     "destinatario": "ANTONELLA GABRIELLI",
     "phone": "098682869",
-    "status": "Tu paquete está en viaje a DEPOSITO SALTO",
-    "updated_at": "2026-12-29T11:00:50"
+    "status": "Tu paquete se encuentra en DEPOSITO SALTO",
+    "updated_at": "2026-12-29T15:00:41"
   },
   "8821882205541": {
     "destinatario": "MELANY GONZALEZ",
@@ -4322,8 +4322,8 @@
   "8821882316052": {
     "destinatario": "ALEJANDRA CRESCI",
     "phone": "099256799",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-29T12:00:39"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-29T15:00:41"
   },
   "8821882342216": {
     "destinatario": "LOREDANA MULLIN",
@@ -4352,8 +4352,8 @@
   "8821882450696": {
     "destinatario": "MELANIE QUIRING",
     "phone": "099389758",
-    "status": "Tu paquete está en viaje a SAN JAVIER",
-    "updated_at": "2026-12-29T14:00:53"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-29T15:00:41"
   },
   "8821882468391": {
     "destinatario": "SILVIA GILINO",
@@ -4382,8 +4382,8 @@
   "8821882678626": {
     "destinatario": "MIRIAM NEVE",
     "phone": "095971952",
-    "status": "Tu paquete fue validado en nuestro centro de distribución",
-    "updated_at": "2026-12-29T11:00:54"
+    "status": "Tu paquete se encuentra en LAS PIEDRAS",
+    "updated_at": "2026-12-29T15:00:43"
   },
   "8821882701737": {
     "destinatario": "BETINA MARTINEZ",
@@ -4394,8 +4394,8 @@
   "8821882731820": {
     "destinatario": "DORYS N. SILVA CESAR",
     "phone": "099864868",
-    "status": "Tu paquete está en viaje a PASO DE LOS TOROS",
-    "updated_at": "2026-12-29T14:00:54"
+    "status": "Tu paquete se encuentra en TRES CRUCES",
+    "updated_at": "2026-12-29T15:00:44"
   },
   "8821882755547": {
     "destinatario": "CAMILA ESTEVES",
@@ -4558,6 +4558,12 @@
     "phone": "091601571",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-29T14:00:58"
+  },
+  "8821887733626": {
+    "destinatario": "WALKIRIA DÍAZ",
+    "phone": "097843516",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-29T15:00:44"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
