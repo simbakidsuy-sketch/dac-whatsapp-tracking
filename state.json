@@ -4310,8 +4310,8 @@
   "8821882205541": {
     "destinatario": "MELANY GONZALEZ",
     "phone": "098071247",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-30T13:00:44"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-30T18:00:37"
   },
   "8821882217688": {
     "destinatario": "VIRGINIA CABRAL",
@@ -4624,6 +4624,18 @@
     "phone": "095301651",
     "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
     "updated_at": "2026-12-30T16:00:44"
+  },
+  "8821893085675": {
+    "destinatario": "DANIELA ACUÑA",
+    "phone": "095383747",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-30T18:00:37"
+  },
+  "8821893234230": {
+    "destinatario": "EUGENIA CERRUTTI",
+    "phone": "099841217",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-30T18:00:38"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
