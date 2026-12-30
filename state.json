@@ -4334,8 +4334,8 @@
   "8821882342216": {
     "destinatario": "LOREDANA MULLIN",
     "phone": "099742144",
-    "status": "Tu paquete se encuentra en CIUDAD DE LA COSTA SHANGRILA",
-    "updated_at": "2026-12-30T16:00:39"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-30T19:00:38"
   },
   "8821882361848": {
     "destinatario": "SOFÍA URÁN",
@@ -4406,8 +4406,8 @@
   "8821882755547": {
     "destinatario": "CAMILA ESTEVES",
     "phone": "098786899",
-    "status": "El destinatario rechazó el paquete, será devuelto al remitente",
-    "updated_at": "2026-12-30T16:00:40"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-30T19:00:38"
   },
   "8821882796868": {
     "destinatario": "RODRIGO BUENAVIDA",
@@ -4550,8 +4550,8 @@
   "8821887470998": {
     "destinatario": "CAROLINA VERGARA",
     "phone": "091918688",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-30T15:00:40"
+    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
+    "updated_at": "2026-12-30T19:00:39"
   },
   "8821887491986": {
     "destinatario": "PAULA CORREA",
@@ -4636,6 +4636,18 @@
     "phone": "099841217",
     "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
     "updated_at": "2026-12-30T18:00:38"
+  },
+  "8821893304415": {
+    "destinatario": "MARIANA QUEVEDO",
+    "phone": "099357399",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-30T19:00:39"
+  },
+  "8821893338640": {
+    "destinatario": "BÁRBARA BEN",
+    "phone": "098371288",
+    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
+    "updated_at": "2026-12-30T19:00:39"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
