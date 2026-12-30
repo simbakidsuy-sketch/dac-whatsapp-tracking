@@ -4352,14 +4352,14 @@
   "8821882401851": {
     "destinatario": "VANESSA SILVA AGOSTA",
     "phone": "092454850",
-    "status": "Tu paquete está en viaje a MALDONADO",
-    "updated_at": "2026-12-29T11:00:52"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-30T12:00:37"
   },
   "8821882450696": {
     "destinatario": "MELANIE QUIRING",
     "phone": "099389758",
-    "status": "Tu paquete está en viaje a SAN JAVIER",
-    "updated_at": "2026-12-30T11:00:31"
+    "status": "Tu paquete se encuentra en SAN JAVIER",
+    "updated_at": "2026-12-30T12:00:37"
   },
   "8821882468391": {
     "destinatario": "SILVIA GILINO",
@@ -4430,14 +4430,14 @@
   "8821884618314": {
     "destinatario": "ALEJANDRA MACARIN",
     "phone": "098598656",
-    "status": "Tu paquete está en viaje a CANELONES",
-    "updated_at": "2026-12-30T11:00:31"
+    "status": "Tu paquete se encuentra en CANELONES",
+    "updated_at": "2026-12-30T12:00:37"
   },
   "8821885134764": {
     "destinatario": "GONZALO GONZÁLEZ",
     "phone": "092955925",
-    "status": "Tu paquete está en viaje a CANELONES",
-    "updated_at": "2026-12-30T11:00:32"
+    "status": "Tu paquete se encuentra en CANELONES",
+    "updated_at": "2026-12-30T12:00:37"
   },
   "8821885370464": {
     "destinatario": "MARCELO LAXAGUE",
@@ -4454,8 +4454,8 @@
   "8821885411257": {
     "destinatario": "MARTHA LAZO",
     "phone": "091791003",
-    "status": "Tu paquete fue validado en nuestro centro de distribución",
-    "updated_at": "2026-12-30T11:00:32"
+    "status": "Tu paquete está en viaje a PANDO",
+    "updated_at": "2026-12-30T12:00:38"
   },
   "8821885424916": {
     "destinatario": "MICAELA NUÑEZ",
@@ -4514,8 +4514,8 @@
   "8821885997242": {
     "destinatario": "FLORENCIA EIRIN",
     "phone": "099494038",
-    "status": "Tu paquete está en viaje a TACUAREMBO DEPOSITO",
-    "updated_at": "2026-12-30T11:00:35"
+    "status": "Tu paquete se encuentra en TACUAREMBO DEPOSITO",
+    "updated_at": "2026-12-30T12:00:38"
   },
   "8821886019194": {
     "destinatario": "MARÍA ALZATE",
@@ -4526,8 +4526,8 @@
   "8821887386018": {
     "destinatario": "CECILIA VILASECA",
     "phone": "098247707",
-    "status": "Tu paquete está en viaje a TACUAREMBO TERMINAL",
-    "updated_at": "2026-12-30T11:00:35"
+    "status": "Tu paquete se encuentra en TACUAREMBO DEPOSITO",
+    "updated_at": "2026-12-30T12:00:38"
   },
   "8821887406196": {
     "destinatario": "ROMINA SOSA",
@@ -4544,8 +4544,8 @@
   "8821887435390": {
     "destinatario": "DAIANA PONS",
     "phone": "098729236",
-    "status": "Tu paquete fue validado en nuestro centro de distribución",
-    "updated_at": "2026-12-29T23:00:37"
+    "status": "Tu paquete está en viaje a TOLEDO",
+    "updated_at": "2026-12-30T12:00:38"
   },
   "8821887470998": {
     "destinatario": "CAROLINA VERGARA",
