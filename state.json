@@ -380,8 +380,8 @@
   "8001885935326": {
     "destinatario": "MAGDALENA BAROFFIO NEGRIN",
     "phone": "097099474",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-31T12:00:35"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-31T15:00:45"
   },
   "8001889140828": {
     "destinatario": "ROMINA RIFFRAN",
@@ -4424,8 +4424,8 @@
   "8821884291657": {
     "destinatario": "DANIELA PEREIRA",
     "phone": "091219470",
-    "status": "Tu paquete está en viaje a MALDONADO",
-    "updated_at": "2026-12-30T11:00:31"
+    "status": "Tu paquete se encuentra en MALDONADO",
+    "updated_at": "2026-12-31T15:00:45"
   },
   "8821884618314": {
     "destinatario": "ALEJANDRA MACARIN",
@@ -4556,8 +4556,8 @@
   "8821887491986": {
     "destinatario": "PAULA CORREA",
     "phone": "095893849",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-31T12:00:35"
+    "status": "Fuimos a tu domicilio a realizar la entrega, pero no se pudo concretar.",
+    "updated_at": "2026-12-31T15:00:46"
   },
   "8821887519576": {
     "destinatario": "ANDREA PURTSCHER",
@@ -4598,8 +4598,8 @@
   "8821891658580": {
     "destinatario": "IRENE RODRÍGUEZ",
     "phone": "094522509",
-    "status": "Tu paquete está en viaje a PAN DE AZUCAR DAC",
-    "updated_at": "2026-12-31T11:00:32"
+    "status": "Tu paquete se encuentra en PAN DE AZUCAR DAC",
+    "updated_at": "2026-12-31T15:00:46"
   },
   "8821891822753": {
     "destinatario": "JIMENA BENITEZ",
@@ -4610,8 +4610,8 @@
   "8821891927828": {
     "destinatario": "BRIAN LOPEZ",
     "phone": "099013876",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-31T14:00:38"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-31T15:00:47"
   },
   "8821891981366": {
     "destinatario": "NATALIA OLIVERA",
