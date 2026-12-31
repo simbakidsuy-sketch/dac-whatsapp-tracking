@@ -380,8 +380,8 @@
   "8001885935326": {
     "destinatario": "MAGDALENA BAROFFIO NEGRIN",
     "phone": "097099474",
-    "status": "Tu paquete está en viaje a MALDONADO",
-    "updated_at": "2026-12-30T11:00:34"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-31T12:00:35"
   },
   "8001889140828": {
     "destinatario": "ROMINA RIFFRAN",
@@ -4322,8 +4322,8 @@
   "8821882235664": {
     "destinatario": "SOL BERRUETA",
     "phone": "099511676",
-    "status": "Tu paquete se encuentra en MALDONADO",
-    "updated_at": "2026-12-30T11:00:31"
+    "status": "Tu paquete se encuentra en SAN CARLOS DAC",
+    "updated_at": "2026-12-31T12:00:34"
   },
   "8821882316052": {
     "destinatario": "ALEJANDRA CRESCI",
@@ -4448,8 +4448,8 @@
   "8821885392333": {
     "destinatario": "JESSICA MARTÍNEZ",
     "phone": "091520996",
-    "status": "Tu paquete está en viaje a SAN CARLOS DAC",
-    "updated_at": "2026-12-30T11:00:32"
+    "status": "En espera para salir a reparto en SAN CARLOS DAC",
+    "updated_at": "2026-12-31T12:00:34"
   },
   "8821885411257": {
     "destinatario": "MARTHA LAZO",
@@ -4520,8 +4520,8 @@
   "8821886019194": {
     "destinatario": "MARÍA ALZATE",
     "phone": "098469456",
-    "status": "Tu paquete está en viaje a SAN CARLOS DAC",
-    "updated_at": "2026-12-30T11:00:35"
+    "status": "Tu paquete se encuentra en SAN CARLOS DAC",
+    "updated_at": "2026-12-31T12:00:35"
   },
   "8821887386018": {
     "destinatario": "CECILIA VILASECA",
@@ -4556,8 +4556,8 @@
   "8821887491986": {
     "destinatario": "PAULA CORREA",
     "phone": "095893849",
-    "status": "Tu paquete está en viaje a MALDONADO",
-    "updated_at": "2026-12-30T11:00:36"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-31T12:00:35"
   },
   "8821887519576": {
     "destinatario": "ANDREA PURTSCHER",
@@ -4568,8 +4568,8 @@
   "8821887733626": {
     "destinatario": "WALKIRIA DÍAZ",
     "phone": "097843516",
-    "status": "Tu paquete se encuentra en CIUDAD DEL PLATA",
-    "updated_at": "2026-12-30T13:00:47"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-31T12:00:36"
   },
   "8821888179753": {
     "destinatario": "FLAVIA ROSAS",
@@ -4586,8 +4586,8 @@
   "8821889116141": {
     "destinatario": "CAMILA MONTERO",
     "phone": "091261565",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-30T16:00:41"
+    "status": "Tu paquete se encuentra en PARQUE DEL PLATA",
+    "updated_at": "2026-12-31T12:00:36"
   },
   "8821889195738": {
     "destinatario": "ANTONELLA LARREA",
@@ -4604,14 +4604,14 @@
   "8821891822753": {
     "destinatario": "JIMENA BENITEZ",
     "phone": "099984941",
-    "status": "Tu paquete fue validado en nuestro centro de distribución",
-    "updated_at": "2026-12-30T21:00:49"
+    "status": "Tu paquete se encuentra en RIVERA DEPOSITO",
+    "updated_at": "2026-12-31T12:00:36"
   },
   "8821891927828": {
     "destinatario": "BRIAN LOPEZ",
     "phone": "099013876",
-    "status": "Tu paquete fue recibido por DAC en: CENTRO DE DISTRIBUCION",
-    "updated_at": "2026-12-30T16:00:43"
+    "status": "Tu paquete se encuentra en PARQUE DEL PLATA",
+    "updated_at": "2026-12-31T12:00:37"
   },
   "8821891981366": {
     "destinatario": "NATALIA OLIVERA",
@@ -4622,8 +4622,8 @@
   "8821892029398": {
     "destinatario": "JESSICA ADINOLFI",
     "phone": "095301651",
-    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
-    "updated_at": "2026-12-31T11:00:33"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-31T12:00:37"
   },
   "8821893085675": {
     "destinatario": "DANIELA ACUÑA",
