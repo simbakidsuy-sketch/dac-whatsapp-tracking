@@ -386,8 +386,8 @@
   "8001889140828": {
     "destinatario": "ROMINA RIFFRAN",
     "phone": "091271074",
-    "status": "Tu paquete se encuentra en TACUAREMBO DEPOSITO",
-    "updated_at": "2026-12-31T11:00:32"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-31T13:00:31"
   },
   "8821381103186": {
     "destinatario": "JURI SILVA",
@@ -4562,8 +4562,8 @@
   "8821887519576": {
     "destinatario": "ANDREA PURTSCHER",
     "phone": "091601571",
-    "status": "Tu paquete está en viaje a MALDONADO",
-    "updated_at": "2026-12-30T11:00:36"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-31T13:00:31"
   },
   "8821887733626": {
     "destinatario": "WALKIRIA DÍAZ",
@@ -4580,8 +4580,8 @@
   "8821889083464": {
     "destinatario": "ALDO BARRIOS CLAVIJO",
     "phone": "098141543",
-    "status": "Tu paquete se encuentra en CENTRO OPERACIONES MVD",
-    "updated_at": "2026-12-31T11:00:31"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-31T13:00:31"
   },
   "8821889116141": {
     "destinatario": "CAMILA MONTERO",
