@@ -4568,8 +4568,8 @@
   "8821887733626": {
     "destinatario": "WALKIRIA DÍAZ",
     "phone": "097843516",
-    "status": "Tu paquete está en reparto (9 a 20hs)",
-    "updated_at": "2026-12-31T12:00:36"
+    "status": "Tu paquete fue entregado",
+    "updated_at": "2026-12-31T14:00:37"
   },
   "8821888179753": {
     "destinatario": "FLAVIA ROSAS",
@@ -4610,8 +4610,8 @@
   "8821891927828": {
     "destinatario": "BRIAN LOPEZ",
     "phone": "099013876",
-    "status": "Tu paquete se encuentra en PARQUE DEL PLATA",
-    "updated_at": "2026-12-31T12:00:37"
+    "status": "Tu paquete está en reparto (9 a 20hs)",
+    "updated_at": "2026-12-31T14:00:38"
   },
   "8821891981366": {
     "destinatario": "NATALIA OLIVERA",
@@ -4628,26 +4628,44 @@
   "8821893085675": {
     "destinatario": "DANIELA ACUÑA",
     "phone": "095383747",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-30T18:00:37"
+    "status": "Tu paquete fue recibido por DAC en: LA COMERCIAL",
+    "updated_at": "2026-12-31T14:00:38"
   },
   "8821893234230": {
     "destinatario": "EUGENIA CERRUTTI",
     "phone": "099841217",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-30T18:00:38"
+    "status": "Tu paquete fue recibido por DAC en: LA COMERCIAL",
+    "updated_at": "2026-12-31T14:00:38"
   },
   "8821893304415": {
     "destinatario": "MARIANA QUEVEDO",
     "phone": "099357399",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-30T19:00:39"
+    "status": "Tu paquete fue recibido por DAC en: LA COMERCIAL",
+    "updated_at": "2026-12-31T14:00:39"
   },
   "8821893338640": {
     "destinatario": "BÁRBARA BEN",
     "phone": "098371288",
-    "status": "El remitente hizo el despacho virtual y DAC está esperando tu paquete",
-    "updated_at": "2026-12-30T19:00:39"
+    "status": "Tu paquete fue recibido por DAC en: LA COMERCIAL",
+    "updated_at": "2026-12-31T14:00:39"
+  },
+  "8821895666888": {
+    "destinatario": "MAIRA FELARTIGAS",
+    "phone": "092366928",
+    "status": "Tu paquete fue recibido por DAC en: LA COMERCIAL",
+    "updated_at": "2026-12-31T14:00:41"
+  },
+  "8821895677869": {
+    "destinatario": "DAMIAN SUAREZ",
+    "phone": "091627787",
+    "status": "Tu paquete fue recibido por DAC en: LA COMERCIAL",
+    "updated_at": "2026-12-31T14:00:41"
+  },
+  "8821895689041": {
+    "destinatario": "GRACIELA VERACHTERT",
+    "phone": "097453329",
+    "status": "Tu paquete fue recibido por DAC en: LA COMERCIAL",
+    "updated_at": "2026-12-31T14:00:42"
   },
   "8991778553211": {
     "destinatario": "ANLIA PENA",
